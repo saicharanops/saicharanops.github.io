@@ -67,6 +67,19 @@ def main() -> int:
     warnings: list[str] = []
 
     html = (DIST / "index.html").read_text(encoding="utf-8")
+
+    # Cache-busting: tag local CSS/JS references with a content hash so
+    # browsers fetch fresh files after each deploy.
+    import hashlib
+    def _bust(m):
+        attr, path = m.group(1), m.group(2)
+        f = DIST / path
+        if not f.exists():
+            return m.group(0)
+        h = hashlib.sha256(f.read_bytes()).hexdigest()[:10]
+        return f'{attr}="{path}?v={h}"'
+    html = re.sub(r'(href|src)="((?:css|js)/[^"?]+)"', _bust, html)
+    (DIST / "index.html").write_text(html, encoding="utf-8")
     c = Collector()
     c.feed(html)
 
@@ -74,7 +87,7 @@ def main() -> int:
         if href.startswith("#") and len(href) > 1 and href[1:] not in c.ids:
             errors.append(f"broken in-page link: {href}")
     for src in c.srcs:
-        if not re.match(r"^(https?:)?//", src) and not (DIST / src).exists():
+        if not re.match(r"^(https?:)?//", src) and not (DIST / src.split("?")[0]).exists():
             errors.append(f"missing file: {src}")
     for ref in c.aria_refs:
         if ref not in c.ids:
