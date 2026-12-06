@@ -5,6 +5,10 @@
  * Only methods with a value are shown on the page. If all three are empty,
  * the Contact section shows a copyable inquiry template instead.
  *
+ * Contact form: paste the Google Apps Script web-app URL into formEndpoint
+ * (see CONTACT-FORM-SETUP.md). While it is empty, the form stays hidden and
+ * the inquiry template is shown instead.
+ *
  * Examples:
  *   email:    "hello@yourdomain.com"
  *   linkedin: "https://www.linkedin.com/in/your-profile"
@@ -17,5 +21,6 @@ window.SITE_CONFIG = {
     email: "",
     linkedin: "",
     github: "https://github.com/saicharanops"
-  }
+  },
+  formEndpoint: "https://script.google.com/macros/s/AKfycbxrN96lz2BpEzvV521S1TICGNiVVqqYtAKsnG-BzBX58ZR5NM-vPyw3eNVpodYXIj7WDQ/exec"
 };

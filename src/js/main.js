@@ -67,7 +67,76 @@
     });
     list.hidden = methods.length === 0;
   }
-  if (fallback) fallback.hidden = methods.length > 0;
+  /* ---------- Contact form (posts to a Google Apps Script web app) ---------- */
+  var form = document.getElementById("contact-form");
+  var endpoint = clean(window.SITE_CONFIG && window.SITE_CONFIG.formEndpoint);
+  if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(endpoint)) endpoint = "";
+  var formOn = !!(form && endpoint && window.fetch && window.URLSearchParams);
+
+  if (fallback) fallback.hidden = formOn || methods.length > 0;
+  if (formOn) {
+    form.hidden = false;
+    var cfStatus = document.getElementById("cf-status");
+    var submit = form.querySelector(".cform__submit");
+    var started = Date.now();
+    var rules = {
+      name: function (v) { return v ? "" : "Please enter your name."; },
+      email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? "" : "Please enter a valid email address."; },
+      message: function (v) { return v.length >= 10 ? "" : "Please add a few words about what you’re deploying."; }
+    };
+    function check(name) {
+      var input = form.elements[name];
+      var msg = rules[name](input.value.trim());
+      var err = document.getElementById("cf-" + name + "-err");
+      err.textContent = msg;
+      if (msg) input.setAttribute("aria-invalid", "true"); else input.removeAttribute("aria-invalid");
+      return !msg;
+    }
+    Object.keys(rules).forEach(function (name) {
+      form.elements[name].addEventListener("blur", function () { if (this.value) check(name); });
+      form.elements[name].addEventListener("input", function () { if (this.getAttribute("aria-invalid")) check(name); });
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var bad = Object.keys(rules).filter(function (n) { return !check(n); });
+      if (bad.length) {
+        cfStatus.className = "cform__status is-error";
+        cfStatus.textContent = "Please fix the highlighted fields.";
+        form.elements[bad[0]].focus();
+        return;
+      }
+      var data = new URLSearchParams();
+      ["name", "email", "company", "cloud", "service", "timeline", "message", "website"].forEach(function (n) {
+        data.append(n, form.elements[n].value.trim());
+      });
+      data.append("page", location.origin + location.pathname);
+      data.append("elapsed", String(Math.round((Date.now() - started) / 1000)));
+
+      submit.disabled = true;
+      submit.textContent = "Sending…";
+      cfStatus.className = "cform__status";
+      cfStatus.textContent = "";
+
+      fetch(endpoint, { method: "POST", body: data })
+        .then(function (r) { return r.json(); })
+        .then(function (res) {
+          if (!res || !res.ok) throw new Error((res && res.error) || "failed");
+          form.reset();
+          cfStatus.className = "cform__status is-ok";
+          cfStatus.textContent = "Thanks — your request was sent" + (res.id ? " (reference " + res.id + ")" : "") + ". I’ll reply by email soon.";
+        })
+        .catch(function () {
+          cfStatus.className = "cform__status is-error";
+          cfStatus.textContent = "Sorry, that didn’t go through. Please try again in a moment" +
+            (email ? ", or email " + email + "." : ".");
+        })
+        .then(function () {
+          submit.disabled = false;
+          submit.textContent = "Send request";
+        });
+    });
+  }
 
   /* ---------- Copy inquiry template ---------- */
   var copyBtn = document.getElementById("copy-template");

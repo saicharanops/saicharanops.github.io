@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A. Sai Charan — DevOps Engineer</title>
-  <meta name="description" content="A. Sai Charan is a DevOps engineer in Hyderabad, India, who deploys and runs cloud infrastructure for applications and AI workloads across AWS and on-premises GPU systems.">
+  <meta name="description" content="A. Sai Charan is a DevOps engineer in Hyderabad, India, who deploys and runs cloud infrastructure for applications and AI workloads across AWS, Google Cloud and Microsoft Azure, including GPU workloads.">
   <meta name="theme-color" content="#0b1220">
   <meta property="og:title" content="A. Sai Charan — DevOps Engineer">
   <meta property="og:description" content="I deploy and run cloud infrastructure for applications and AI workloads.">
@@ -69,7 +69,8 @@
         <div class="hero__copy">
           <p class="eyebrow">DevOps Engineer · Hyderabad, India</p>
           <h1 id="hero-title">I deploy and run cloud infrastructure for applications and AI&nbsp;workloads.</h1>
-          <p class="hero__lede">I’m Sai Charan, a DevOps engineer in Hyderabad. I help teams automate releases, manage cloud spend, and keep containerized applications running across AWS and on-premises GPU systems.</p>
+          <p class="hero__lede">I’m Sai Charan, a DevOps engineer in Hyderabad. I help teams automate releases, manage cloud spend, and keep containerized applications running across AWS, Google Cloud and Microsoft Azure, including GPU workloads.</p>
+          <ul class="hero__mc" aria-label="Clouds I work with"><li><span class="hero__mc-k">Multi-cloud</span></li><li>AWS</li><li>Google Cloud</li><li>Microsoft Azure</li></ul>
           <div class="hero__actions">
             <a class="btn btn--primary" href="#work">Explore my work</a>
             <a class="btn btn--ghost" href="#contact">Discuss a project</a>
@@ -78,8 +79,8 @@
 
         <figure class="hero__art">
           <svg viewBox="0 0 520 450" role="img" aria-labelledby="hero-art-title hero-art-desc">
-            <title id="hero-art-title">Conceptual illustration: cloud compute connected to an on-premises GPU workstation</title>
-            <desc id="hero-art-desc">A cloud region containing two application servers and a database is linked by deployment and monitoring connections to an on-premises GPU workstation running containers for a video application, inference and monitoring.</desc>
+            <title id="hero-art-title">Conceptual illustration: cloud compute with a GPU instance, connected to an on-premises site over a VPN</title>
+            <desc id="hero-art-desc">A cloud region containing an application server, a GPU instance and a database is linked by a site-to-site VPN to an on-premises site where cameras and an edge device send video frames to the cloud.</desc>
             <defs>
               <linearGradient id="ha-panel" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0" stop-color="#16243f" /><stop offset="1" stop-color="#101b30" />
@@ -87,7 +88,7 @@
             </defs>
             <!-- cloud region -->
             <rect class="ha-panel" x="20" y="16" width="480" height="170" rx="16" />
-            <text class="ha-tag" x="44" y="46">CLOUD · AWS / GCP</text>
+            <text class="ha-tag" x="44" y="46">MULTI-CLOUD · AWS / GCP / AZURE</text>
             <path class="ha-cloudmark" d="M440 44c0-8 6-13 13-13 5 0 9 3 11 7 1 0 2-1 4-1 6 0 10 4 10 10 0 5-4 9-9 9h-26c-4 0-7-3-7-7 0-3 2-5 4-5z" />
             <g class="ha-node">
               <rect x="44" y="66" width="130" height="94" rx="10" />
@@ -97,9 +98,9 @@
             </g>
             <g class="ha-node">
               <rect x="195" y="66" width="130" height="94" rx="10" />
-              <line x1="211" y1="88" x2="309" y2="88" /><line x1="211" y1="102" x2="291" y2="102" />
-              <circle class="ha-led" cx="303" cy="102" r="3" />
-              <text class="ha-label" x="211" y="140">app server</text>
+              <rect class="ha-gpu" x="211" y="80" width="98" height="36" rx="5" />
+              <circle cx="236" cy="98" r="10" /><circle cx="284" cy="98" r="10" />
+              <text class="ha-label" x="211" y="140">GPU instance</text>
             </g>
             <g class="ha-node">
               <rect x="346" y="66" width="130" height="94" rx="10" />
@@ -111,26 +112,24 @@
             <path class="ha-link" d="M150 186 V284" />
             <path class="ha-link ha-link--rev" d="M370 186 V284" />
             <rect class="ha-pill" x="186" y="219" width="148" height="30" rx="15" />
-            <text class="ha-pilltext" x="260" y="239" text-anchor="middle">deploy · monitor</text>
+            <text class="ha-pilltext" x="260" y="239" text-anchor="middle">site-to-site VPN</text>
 
             <!-- on-prem -->
             <rect class="ha-panel" x="20" y="284" width="480" height="150" rx="16" />
-            <text class="ha-tag" x="44" y="314">ON-PREMISES · GPU WORKSTATION</text>
+            <text class="ha-tag" x="44" y="314">ON-PREMISES · CAMERAS &amp; EDGE</text>
             <g class="ha-node">
               <rect x="44" y="330" width="214" height="84" rx="10" />
-              <rect class="ha-gpu" x="60" y="344" width="86" height="40" rx="5" />
-              <circle cx="82" cy="364" r="11" /><circle cx="124" cy="364" r="11" />
-              <rect class="ha-gpu" x="156" y="344" width="86" height="40" rx="5" />
-              <circle cx="178" cy="364" r="11" /><circle cx="220" cy="364" r="11" />
-              <text class="ha-label" x="60" y="404">GPUs</text>
+              <g class="ha-cam"><rect x="62" y="346" width="54" height="26" rx="6" /><circle cx="104" cy="359" r="7" /><line x1="76" y1="372" x2="76" y2="392" /></g>
+              <g class="ha-cam"><rect x="150" y="346" width="54" height="26" rx="6" /><circle cx="192" cy="359" r="7" /><line x1="164" y1="372" x2="164" y2="392" /></g>
+              <text class="ha-label" x="60" y="404">cameras</text>
             </g>
             <g class="ha-node ha-node--stack">
-              <rect x="276" y="330" width="200" height="24" rx="6" /><text class="ha-small" x="290" y="347">video app</text>
-              <rect x="276" y="360" width="200" height="24" rx="6" /><text class="ha-small" x="290" y="377">inference</text>
-              <rect x="276" y="390" width="200" height="24" rx="6" /><text class="ha-small" x="290" y="407">monitoring</text>
-              <text class="ha-small ha-dim" x="468" y="347" text-anchor="end">container</text>
-              <text class="ha-small ha-dim" x="468" y="377" text-anchor="end">container</text>
-              <text class="ha-small ha-dim" x="468" y="407" text-anchor="end">container</text>
+              <rect x="276" y="330" width="200" height="24" rx="6" /><text class="ha-small" x="290" y="347">edge device</text>
+              <rect x="276" y="360" width="200" height="24" rx="6" /><text class="ha-small" x="290" y="377">frame capture</text>
+              <rect x="276" y="390" width="200" height="24" rx="6" /><text class="ha-small" x="290" y="407">VPN gateway</text>
+              <text class="ha-small ha-dim" x="468" y="347" text-anchor="end">on site</text>
+              <text class="ha-small ha-dim" x="468" y="377" text-anchor="end">frames</text>
+              <text class="ha-small ha-dim" x="468" y="407" text-anchor="end">encrypted</text>
             </g>
           </svg>
           <figcaption>Conceptual illustration — not a diagram of a specific system.</figcaption>
@@ -141,7 +140,7 @@
     <!-- ============ EVIDENCE ============ -->
     <section class="evidence" aria-labelledby="evidence-title">
       <div class="container">
-        <h2 class="visually-hidden" id="evidence-title">Results from my work at TRIDE</h2>
+        <h2 class="visually-hidden" id="evidence-title">Results from my DevOps work</h2>
         <ul class="evidence__list">
           <li class="stat">
             <p class="stat__value"><span class="mono">11.56%</span></p>
@@ -159,7 +158,7 @@
             <p class="stat__context">Three containerized databases and one AWS RDS instance that I configure and maintain.</p>
           </li>
         </ul>
-        <p class="evidence__note">Figures are from my role as DevOps Engineer at TRIDE, May–October 2026.</p>
+        <p class="evidence__note">Figures are from my work as a DevOps Engineer, May–October 2026.</p>
       </div>
     </section>
 
@@ -169,7 +168,7 @@
         <header class="section-head">
           <p class="eyebrow eyebrow--dark">Featured work</p>
           <h2 id="work-title">Three projects, in detail</h2>
-          <p class="section-head__lede">Each case study comes from my work as a DevOps Engineer at TRIDE. Client and project names are withheld; the problems, my part in them and the results are described as they happened.</p>
+          <p class="section-head__lede">Each case study comes from my work as a DevOps Engineer. Company, client and project names are withheld; the problems, my part in them and the results are described as they happened.</p>
         </header>
 
         <!-- Lifecycle overview -->
@@ -180,8 +179,8 @@
           </div>
           <ol class="lifecycle__list">
             <li><a href="#case-cicd"><span class="lc-step mono">01 · Release</span><strong>Automated pipelines with quality checks</strong><span class="lc-tools mono">Jenkins · ECR · ECS · EKS</span></a></li>
-            <li><a href="#more-title"><span class="lc-step mono">02 · Deploy</span><strong>Applications on cloud servers</strong><span class="lc-tools mono">EC2 · Docker · Nginx · DNS</span></a></li>
-            <li><a href="#case-gpu"><span class="lc-step mono">03 · Run AI</span><strong>GPU inference on own hardware</strong><span class="lc-tools mono">NVIDIA runtime · CUDA · K3s</span></a></li>
+            <li><a href="#more-title"><span class="lc-step mono">02 · Deploy</span><strong>Applications on cloud servers</strong><span class="lc-tools mono">EC2 · Cloud Run · Terraform</span></a></li>
+            <li><a href="#case-gpu"><span class="lc-step mono">03 · Run AI</span><strong>GPU inference on AWS</strong><span class="lc-tools mono">NVIDIA runtime · CUDA · VPN</span></a></li>
             <li><a href="#case-gpu"><span class="lc-step mono">04 · Observe</span><strong>Metrics and dashboards</strong><span class="lc-tools mono">Prometheus · Grafana</span></a></li>
             <li><a href="#case-db"><span class="lc-step mono">05 · Recover</span><strong>Backups, restores, RDS upkeep</strong><span class="lc-tools mono">PostgreSQL · RDS</span></a></li>
             <li><a href="#case-cost"><span class="lc-step mono">06 · Optimize</span><strong>Cloud cost control and alerts</strong><span class="lc-tools mono">AWS billing · GCP budgets</span></a></li>
@@ -257,10 +256,257 @@
 
         <!-- Case 2: GPU (main visual case) -->
         <article class="case case--feature" id="case-gpu" aria-labelledby="case-gpu-title">
-          <figure class="case__cover">
-            <img src="img/railway-camera.svg" width="1200" height="560" loading="lazy" decoding="async"
-                 alt="Illustration of a trackside camera on a pole watching railway tracks at dusk, with a train approaching in the distance.">
-            <figcaption><span class="badge badge--illus">Illustration</span> Original artwork, not footage from the project.</figcaption>
+          <figure class="case__cover flowart">
+            <svg class="flowart__svg flowart__svg--wide" viewBox="0 0 1200 512" role="img" aria-labelledby="faw-t faw-d">
+<title id="faw-t">Animated illustration: from video frames to a user dashboard</title>
+<desc id="faw-d">Two zones joined by a site-to-site VPN. On the railway site, a trackside camera captures video frames and an edge device collects them; there is no GPU on site. The frames travel through the encrypted site-to-site VPN to AWS, where a GPU instance runs Docker with the NVIDIA runtime and CUDA. AI analytics marks a train in the frame, and the results reach a dashboard for the user.</desc>
+<defs>
+<linearGradient id="faw-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1a30"/><stop offset="1" stop-color="#060b16"/></linearGradient>
+<radialGradient id="faw-spot" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="#5cd3e6" stop-opacity=".16"/><stop offset="1" stop-color="#5cd3e6" stop-opacity="0"/></radialGradient>
+<linearGradient id="faw-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#152640"/><stop offset="1" stop-color="#0c1628"/></linearGradient>
+<pattern id="faw-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" class="fa-griddot"/></pattern>
+
+<symbol id="faw-frame" viewBox="-17 -12 34 24"><rect x="-16" y="-11" width="32" height="22" rx="4" class="fa-frame"/><path d="M-11 7 L-4 -1 L1 4 L5 0 L12 7 Z" class="fa-frame-in"/><circle cx="-7" cy="-4" r="2.5" class="fa-frame-in"/></symbol>
+<symbol id="faw-result" viewBox="-17 -11 34 22"><rect x="-16" y="-10" width="32" height="20" rx="10" class="fa-result"/><path d="M-6 0 L-1 5 L8 -5" class="fa-result-tick"/></symbol>
+</defs>
+<rect width="1200" height="512" fill="url(#faw-bg)"/>
+<rect width="1200" height="512" fill="url(#faw-grid)"/>
+<rect width="1200" height="358" fill="url(#faw-spot)"/>
+<rect x="12" y="62" width="440" height="376" rx="20" class="fa-zone"/><text x="30" y="87" class="fa-zone-t">ON-PREMISES · RAILWAY SITE</text>
+<rect x="520" y="62" width="666" height="376" rx="20" class="fa-zone"/><text x="538" y="87" class="fa-zone-t">AWS CLOUD</text>
+<circle cx="32" cy="39" r="5" class="fa-live"/>
+<text x="46" y="44" class="fa-head">RAILWAY VIDEO ANALYTICS · DATA FLOW</text>
+<use href="#faw-frame" x="870" y="27" width="34" height="24"/>
+<text x="910" y="44" class="fa-legend">Video frame</text>
+<use href="#faw-result" x="1028" y="27" width="34" height="24"/>
+<text x="1068" y="44" class="fa-legend">Result</text>
+<path id="faw-l0" d="M164 232 H300" class="fa-link"/>
+<path id="faw-l1" d="M390 232 H582" class="fa-link"/>
+<path id="faw-l2" d="M672 232 H808" class="fa-link"/>
+<path id="faw-l3" d="M898 232 H1034" class="fa-link fa-link--out"/>
+<g class="fa-pkts">
+<use href="#faw-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.00s" repeatCount="indefinite"><mpath href="#faw-l0"/></animateMotion></use>
+<use href="#faw-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.90s" repeatCount="indefinite"><mpath href="#faw-l0"/></animateMotion></use>
+<use href="#faw-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.00s" repeatCount="indefinite"><mpath href="#faw-l1"/></animateMotion></use>
+<use href="#faw-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.90s" repeatCount="indefinite"><mpath href="#faw-l1"/></animateMotion></use>
+<use href="#faw-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.00s" repeatCount="indefinite"><mpath href="#faw-l2"/></animateMotion></use>
+<use href="#faw-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.90s" repeatCount="indefinite"><mpath href="#faw-l2"/></animateMotion></use>
+<use href="#faw-result" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.00s" repeatCount="indefinite"><mpath href="#faw-l3"/></animateMotion></use>
+<use href="#faw-result" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.90s" repeatCount="indefinite"><mpath href="#faw-l3"/></animateMotion></use>
+</g>
+<g class="fa-card" style="--accent:#5cd3e6"><rect x="19" y="99" width="200" height="330" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="0s" repeatCount="indefinite"/></rect><rect x="24" y="104" width="190" height="320" rx="16" fill="url(#faw-card)" class="fa-card-bg"/><path d="M40 105.5 H198" class="fa-card-top"/><text x="42" y="138" class="fa-num">01</text><rect x="117.80000000000001" y="122" width="78.19999999999999" height="24" rx="12" class="fa-pill"/><text x="156.9" y="138.5" class="fa-pill-t">CAPTURE</text><g transform="translate(119.0 232) scale(0.74)">
+  <g class="fa-cam">
+    <line x1="-95" y1="84" x2="100" y2="84" class="fa-rail"/>
+    <line x1="-95" y1="96" x2="100" y2="96" class="fa-rail"/>
+    <g class="fa-sleepers"><line x1="-80" y1="80" x2="-80" y2="100"/><line x1="-50" y1="80" x2="-50" y2="100"/><line x1="-20" y1="80" x2="-20" y2="100"/><line x1="10" y1="80" x2="10" y2="100"/><line x1="40" y1="80" x2="40" y2="100"/><line x1="70" y1="80" x2="70" y2="100"/></g>
+    <polygon points="-6,-30 98,62 30,78" class="fa-cone"/>
+    <rect x="-72" y="-46" width="9" height="130" rx="3" class="fa-pole"/>
+    <rect x="-66" y="-40" width="40" height="7" rx="3" class="fa-pole"/>
+    <g transform="translate(-14 -36) rotate(28)">
+      <rect x="-30" y="-15" width="62" height="30" rx="7" class="fa-camhead"/>
+      <rect x="-34" y="-20" width="64" height="8" rx="3" class="fa-hood"/>
+      <circle cx="33" cy="0" r="9" class="fa-lens"/>
+      <circle cx="33" cy="0" r="4" class="fa-lens-in"/>
+    </g>
+    <circle cx="-34" cy="-60" r="5" class="fa-rec"/>
+  </g></g><line x1="42" y1="318" x2="196" y2="318" class="fa-sep"/><text x="42" y="350" class="fa-name">Camera</text><text x="42" y="374" class="fa-sub">Trackside video feed</text><circle cx="48" cy="400" r="4" class="fa-tag-dot"/><text x="60" y="404.5" class="fa-tag">Video frames</text></g>
+<g class="fa-card" style="--accent:#34d399"><rect x="245" y="99" width="200" height="330" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="1s" repeatCount="indefinite"/></rect><rect x="250" y="104" width="190" height="320" rx="16" fill="url(#faw-card)" class="fa-card-bg"/><path d="M266 105.5 H424" class="fa-card-top"/><text x="268" y="138" class="fa-num">02</text><rect x="369.6" y="122" width="52.4" height="24" rx="12" class="fa-pill"/><text x="395.8" y="138.5" class="fa-pill-t">EDGE</text><g transform="translate(345.0 232) scale(0.74)">
+  <g class="fa-dev">
+    <rect x="-92" y="-66" width="184" height="132" rx="14" class="fa-box"/>
+    <g class="fa-vents"><line x1="-74" y1="-48" x2="-46" y2="-48"/><line x1="-74" y1="-40" x2="-46" y2="-40"/><line x1="-74" y1="-32" x2="-46" y2="-32"/></g>
+    <rect x="-30" y="-30" width="60" height="60" rx="7" class="fa-chip"/>
+    <g class="fa-pins"><line x1="-18" y1="-36" x2="-18" y2="-30"/><line x1="-18" y1="30" x2="-18" y2="36"/><line x1="-6" y1="-36" x2="-6" y2="-30"/><line x1="-6" y1="30" x2="-6" y2="36"/><line x1="6" y1="-36" x2="6" y2="-30"/><line x1="6" y1="30" x2="6" y2="36"/><line x1="18" y1="-36" x2="18" y2="-30"/><line x1="18" y1="30" x2="18" y2="36"/><line x1="-36" y1="-18" x2="-30" y2="-18"/><line x1="30" y1="-18" x2="36" y2="-18"/><line x1="-36" y1="-6" x2="-30" y2="-6"/><line x1="30" y1="-6" x2="36" y2="-6"/><line x1="-36" y1="6" x2="-30" y2="6"/><line x1="30" y1="6" x2="36" y2="6"/><line x1="-36" y1="18" x2="-30" y2="18"/><line x1="30" y1="18" x2="36" y2="18"/></g>
+    <rect x="-18" y="-18" width="36" height="36" rx="4" class="fa-core"/>
+    <text x="0" y="5" class="fa-chip-t">I/O</text>
+    <circle cx="56" cy="-44" r="16" class="fa-fan"/>
+    <g class="fa-fan-blades" transform="translate(56 -44)"><path d="M0 0 L0 -12 A12 12 0 0 1 10 -6 Z"/><path d="M0 0 L10 6 A12 12 0 0 1 -1 12 Z"/><path d="M0 0 L-10 6 A12 12 0 0 1 -10 -6 Z"/></g>
+    <circle cx="48" cy="46" r="4" class="fa-led"/><circle cx="62" cy="46" r="4" class="fa-led fa-led--2"/><circle cx="76" cy="46" r="4" class="fa-led fa-led--3"/>
+  </g></g><line x1="268" y1="318" x2="422" y2="318" class="fa-sep"/><text x="268" y="350" class="fa-name">Edge device</text><text x="268" y="374" class="fa-sub">Collects frames on site</text><circle cx="274" cy="400" r="4" class="fa-tag-dot"/><text x="286" y="404.5" class="fa-tag">No GPU on site</text></g>
+<g class="fa-card" style="--accent:#fbbf24"><rect x="527" y="99" width="200" height="330" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="2s" repeatCount="indefinite"/></rect><rect x="532" y="104" width="190" height="320" rx="16" fill="url(#faw-card)" class="fa-card-bg"/><path d="M548 105.5 H706" class="fa-card-top"/><text x="550" y="138" class="fa-num">03</text><rect x="643.0" y="122" width="61.0" height="24" rx="12" class="fa-pill"/><text x="673.5" y="138.5" class="fa-pill-t">INFER</text><g transform="translate(627.0 232) scale(0.74)">
+  <g class="fa-cloud">
+    <path d="M-72 46 C-112 46 -112 -8 -72 -10 C-70 -56 -6 -70 14 -34 C40 -62 96 -48 88 -4 C120 0 118 46 82 46 Z" class="fa-cloud-shape"/>
+    <rect x="-24" y="-25" width="48" height="42" rx="6" class="fa-chip fa-chip--aws"/>
+    <g class="fa-pins fa-pins--aws"><line x1="-12" y1="-30" x2="-12" y2="-25"/><line x1="-12" y1="17" x2="-12" y2="22"/><line x1="0" y1="-30" x2="0" y2="-25"/><line x1="0" y1="17" x2="0" y2="22"/><line x1="12" y1="-30" x2="12" y2="-25"/><line x1="12" y1="17" x2="12" y2="22"/><line x1="-29" y1="-16" x2="-24" y2="-16"/><line x1="24" y1="-16" x2="29" y2="-16"/><line x1="-29" y1="-4" x2="-24" y2="-4"/><line x1="24" y1="-4" x2="29" y2="-4"/><line x1="-29" y1="8" x2="-24" y2="8"/><line x1="24" y1="8" x2="29" y2="8"/></g>
+    <rect x="-14" y="-15" width="28" height="22" rx="3" class="fa-core fa-core--aws"/>
+    <text x="0" y="0" class="fa-chip-t">GPU</text>
+    <text x="0" y="38" class="fa-aws-s">AWS</text>
+    <g class="fa-cloud-dots"><circle cx="-62" cy="30" r="3.5"/><circle cx="-50" cy="30" r="3.5"/><circle cx="-38" cy="30" r="3.5"/></g>
+  </g></g><line x1="550" y1="318" x2="704" y2="318" class="fa-sep"/><text x="550" y="350" class="fa-name">GPU on AWS</text><text x="550" y="374" class="fa-sub">Docker · NVIDIA · CUDA</text><circle cx="556" cy="400" r="4" class="fa-tag-dot"/><text x="568" y="404.5" class="fa-tag">GPU inference</text></g>
+<g class="fa-card" style="--accent:#a78bfa"><rect x="753" y="99" width="200" height="330" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="3s" repeatCount="indefinite"/></rect><rect x="758" y="104" width="190" height="320" rx="16" fill="url(#faw-card)" class="fa-card-bg"/><path d="M774 105.5 H932" class="fa-card-top"/><text x="776" y="138" class="fa-num">04</text><rect x="851.8" y="122" width="78.19999999999999" height="24" rx="12" class="fa-pill"/><text x="890.9" y="138.5" class="fa-pill-t">ANALYSE</text><g transform="translate(853.0 232) scale(0.74)">
+  <g class="fa-ana">
+    <rect x="-88" y="-64" width="176" height="128" rx="10" class="fa-box"/>
+    <rect x="-76" y="-52" width="152" height="104" rx="6" class="fa-screen"/>
+    <path d="M-30 52 L-6 -30 M30 52 L6 -30" class="fa-track"/>
+    <path d="M-22 26 L22 26 M-16 4 L16 4 M-11 -14 L11 -14" class="fa-track fa-track--thin"/>
+    <g class="fa-det">
+      <rect x="-24" y="-44" width="48" height="40" rx="3" class="fa-bbox"/>
+      <rect x="-24" y="-56" width="40" height="12" rx="2" class="fa-bbox-tag"/>
+      <text x="-20" y="-47" class="fa-tag-t">train</text>
+    </g>
+    <g class="fa-det fa-det--2">
+      <rect x="34" y="4" width="32" height="40" rx="3" class="fa-bbox fa-bbox--amber"/>
+    </g>
+    <g class="fa-corners"><path d="M-70 -36 V-46 H-60 M60 -46 H70 -36 M70 36 V46 H60 M-60 46 H-70 V36"/></g>
+    <rect x="-76" y="-52" width="152" height="3" class="fa-scan"/>
+  </g></g><line x1="776" y1="318" x2="930" y2="318" class="fa-sep"/><text x="776" y="350" class="fa-name">AI analytics</text><text x="776" y="374" class="fa-sub">Per-frame detection</text><circle cx="782" cy="400" r="4" class="fa-tag-dot"/><text x="794" y="404.5" class="fa-tag">Model output</text></g>
+<g class="fa-card" style="--accent:#60a5fa"><rect x="979" y="99" width="200" height="330" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="4s" repeatCount="indefinite"/></rect><rect x="984" y="104" width="190" height="320" rx="16" fill="url(#faw-card)" class="fa-card-bg"/><path d="M1000 105.5 H1158" class="fa-card-top"/><text x="1002" y="138" class="fa-num">05</text><rect x="1103.6" y="122" width="52.4" height="24" rx="12" class="fa-pill"/><text x="1129.8" y="138.5" class="fa-pill-t">VIEW</text><g transform="translate(1079.0 232) scale(0.74)">
+  <g class="fa-dash">
+    <rect x="-96" y="-68" width="192" height="118" rx="10" class="fa-box"/>
+    <rect x="-86" y="-58" width="172" height="98" rx="5" class="fa-screen"/>
+    <rect x="-86" y="-58" width="172" height="14" rx="5" class="fa-dash-head"/>
+    <circle cx="-76" cy="-51" r="3" class="fa-dot"/><circle cx="-66" cy="-51" r="3" class="fa-dot"/>
+    <g><rect x="-70" y="2" width="10" height="22" rx="2" class="fa-bar fa-bar--0"/><rect x="-54" y="-10" width="10" height="34" rx="2" class="fa-bar fa-bar--1"/><rect x="-38" y="6" width="10" height="18" rx="2" class="fa-bar fa-bar--2"/><rect x="-22" y="-16" width="10" height="40" rx="2" class="fa-bar fa-bar--3"/><rect x="-6" y="-4" width="10" height="28" rx="2" class="fa-bar fa-bar--4"/></g>
+    <line x1="-74" y1="26" x2="2" y2="26" class="fa-axis"/>
+    <polyline points="12,14 26,4 40,10 54,-14 70,-22" class="fa-line"/>
+    <circle cx="70" cy="-22" r="4" class="fa-line-dot"/>
+    <rect x="12" y="-36" width="60" height="9" rx="4" class="fa-alert"/>
+    <path d="M-12 50 L-20 66 H20 L12 50" class="fa-stand"/>
+    <g class="fa-user" transform="translate(86 42)">
+      <circle cx="0" cy="-8" r="11" class="fa-user-c"/>
+      <path d="M-18 22 C-18 6 18 6 18 22 Z" class="fa-user-c"/>
+    </g>
+  </g></g><line x1="1002" y1="318" x2="1156" y2="318" class="fa-sep"/><text x="1002" y="350" class="fa-name">User dashboard</text><text x="1002" y="374" class="fa-sub">Results and alerts</text><circle cx="1008" cy="400" r="4" class="fa-tag-dot"/><text x="1020" y="404.5" class="fa-tag">For the user</text></g>
+<circle cx="214" cy="232" r="5" class="fa-port"/>
+<circle cx="440" cy="232" r="5" class="fa-port"/>
+<circle cx="722" cy="232" r="5" class="fa-port"/>
+<circle cx="948" cy="232" r="5" class="fa-port"/>
+<circle cx="250" cy="232" r="5" class="fa-port"/>
+<circle cx="532" cy="232" r="5" class="fa-port"/>
+<circle cx="758" cy="232" r="5" class="fa-port"/>
+<circle cx="984" cy="232" r="5" class="fa-port"/>
+<rect x="440" y="217" width="92" height="30" class="fa-tunnel"/><g transform="translate(486.0 186)"><circle r="17" class="fa-lock-bg"/><path d="M-5 -3 V-7 A5 5 0 0 1 5 -7 V-3" class="fa-lock-shackle"/><rect x="-8" y="-3" width="16" height="12" rx="2.5" class="fa-lock-body"/></g><text transform="translate(491.0 328) rotate(-90)" class="fa-vpn-t">SITE-TO-SITE VPN</text>
+<use href="#faw-frame" x="215.0" y="220" width="34" height="24" class="fa-static"/>
+<use href="#faw-frame" x="469.0" y="220" width="34" height="24" class="fa-static"/>
+<use href="#faw-frame" x="723.0" y="220" width="34" height="24" class="fa-static"/>
+<use href="#faw-result" x="949.0" y="220" width="34" height="24" class="fa-static"/>
+<path id="faw-rail" d="M119.0 478 H1079.0" class="fa-rail-line"/>
+<circle cx="119.0" cy="478" r="7" class="fa-node"/><circle cx="119.0" cy="478" r="7" fill="#5cd3e6" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="0s" repeatCount="indefinite"/></circle>
+<circle cx="345.0" cy="478" r="7" class="fa-node"/><circle cx="345.0" cy="478" r="7" fill="#34d399" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="1s" repeatCount="indefinite"/></circle>
+<circle cx="627.0" cy="478" r="7" class="fa-node"/><circle cx="627.0" cy="478" r="7" fill="#fbbf24" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="2s" repeatCount="indefinite"/></circle>
+<circle cx="853.0" cy="478" r="7" class="fa-node"/><circle cx="853.0" cy="478" r="7" fill="#a78bfa" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="3s" repeatCount="indefinite"/></circle>
+<circle cx="1079.0" cy="478" r="7" class="fa-node"/><circle cx="1079.0" cy="478" r="7" fill="#60a5fa" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="4s" repeatCount="indefinite"/></circle>
+<g class="fa-pkts"><circle r="5" class="fa-runner"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear"><mpath href="#faw-rail"/></animateMotion></circle></g>
+</svg>
+            <svg class="flowart__svg flowart__svg--tall" viewBox="0 0 600 1404" role="img" aria-labelledby="fat-t fat-d">
+<title id="fat-t">Animated illustration: from video frames to a user dashboard</title>
+<desc id="fat-d">Two zones joined by a site-to-site VPN. On the railway site, a trackside camera captures video frames and an edge device collects them; there is no GPU on site. The frames travel through the encrypted site-to-site VPN to AWS, where a GPU instance runs Docker with the NVIDIA runtime and CUDA. AI analytics marks a train in the frame, and the results reach a dashboard for the user.</desc>
+<defs>
+<linearGradient id="fat-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1a30"/><stop offset="1" stop-color="#060b16"/></linearGradient>
+<radialGradient id="fat-spot" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="#5cd3e6" stop-opacity=".16"/><stop offset="1" stop-color="#5cd3e6" stop-opacity="0"/></radialGradient>
+<linearGradient id="fat-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#152640"/><stop offset="1" stop-color="#0c1628"/></linearGradient>
+<pattern id="fat-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" class="fa-griddot"/></pattern>
+
+<symbol id="fat-frame" viewBox="-17 -12 34 24"><rect x="-16" y="-11" width="32" height="22" rx="4" class="fa-frame"/><path d="M-11 7 L-4 -1 L1 4 L5 0 L12 7 Z" class="fa-frame-in"/><circle cx="-7" cy="-4" r="2.5" class="fa-frame-in"/></symbol>
+<symbol id="fat-result" viewBox="-17 -11 34 22"><rect x="-16" y="-10" width="32" height="20" rx="10" class="fa-result"/><path d="M-6 0 L-1 5 L8 -5" class="fa-result-tick"/></symbol>
+</defs>
+<rect width="600" height="1404" fill="url(#fat-bg)"/>
+<rect width="600" height="1404" fill="url(#fat-grid)"/>
+<rect width="600" height="491" fill="url(#fat-spot)"/>
+<rect x="10" y="78" width="580" height="478" rx="20" class="fa-zone"/><text x="28" y="103" class="fa-zone-t">ON-PREMISES · RAILWAY SITE</text>
+<rect x="10" y="674" width="580" height="708" rx="20" class="fa-zone"/><text x="28" y="699" class="fa-zone-t">AWS CLOUD</text>
+<circle cx="32" cy="47" r="5" class="fa-live"/>
+<text x="46" y="52" class="fa-head">RAILWAY VIDEO ANALYTICS · DATA FLOW</text>
+<path id="fat-l0" d="M142 260 V400" class="fa-link"/>
+<path id="fat-l1" d="M142 490 V766" class="fa-link"/>
+<path id="fat-l2" d="M142 856 V996" class="fa-link"/>
+<path id="fat-l3" d="M142 1086 V1226" class="fa-link fa-link--out"/>
+<g class="fa-pkts">
+<use href="#fat-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.00s" repeatCount="indefinite"><mpath href="#fat-l0"/></animateMotion></use>
+<use href="#fat-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.90s" repeatCount="indefinite"><mpath href="#fat-l0"/></animateMotion></use>
+<use href="#fat-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.00s" repeatCount="indefinite"><mpath href="#fat-l1"/></animateMotion></use>
+<use href="#fat-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.90s" repeatCount="indefinite"><mpath href="#fat-l1"/></animateMotion></use>
+<use href="#fat-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.00s" repeatCount="indefinite"><mpath href="#fat-l2"/></animateMotion></use>
+<use href="#fat-frame" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.90s" repeatCount="indefinite"><mpath href="#fat-l2"/></animateMotion></use>
+<use href="#fat-result" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.00s" repeatCount="indefinite"><mpath href="#fat-l3"/></animateMotion></use>
+<use href="#fat-result" x="-17" y="-12" width="34" height="24" class="fa-pkt"><animateMotion dur="1.8s" begin="-0.90s" repeatCount="indefinite"><mpath href="#fat-l3"/></animateMotion></use>
+</g>
+<g class="fa-card" style="--accent:#5cd3e6"><rect x="19" y="115" width="562" height="200" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="0s" repeatCount="indefinite"/></rect><rect x="24" y="120" width="552" height="190" rx="16" fill="url(#fat-card)" class="fa-card-bg"/><path d="M40 121.5 H560" class="fa-card-top"/><g transform="translate(142 219.0) scale(0.86)">
+  <g class="fa-cam">
+    <line x1="-95" y1="84" x2="100" y2="84" class="fa-rail"/>
+    <line x1="-95" y1="96" x2="100" y2="96" class="fa-rail"/>
+    <g class="fa-sleepers"><line x1="-80" y1="80" x2="-80" y2="100"/><line x1="-50" y1="80" x2="-50" y2="100"/><line x1="-20" y1="80" x2="-20" y2="100"/><line x1="10" y1="80" x2="10" y2="100"/><line x1="40" y1="80" x2="40" y2="100"/><line x1="70" y1="80" x2="70" y2="100"/></g>
+    <polygon points="-6,-30 98,62 30,78" class="fa-cone"/>
+    <rect x="-72" y="-46" width="9" height="130" rx="3" class="fa-pole"/>
+    <rect x="-66" y="-40" width="40" height="7" rx="3" class="fa-pole"/>
+    <g transform="translate(-14 -36) rotate(28)">
+      <rect x="-30" y="-15" width="62" height="30" rx="7" class="fa-camhead"/>
+      <rect x="-34" y="-20" width="64" height="8" rx="3" class="fa-hood"/>
+      <circle cx="33" cy="0" r="9" class="fa-lens"/>
+      <circle cx="33" cy="0" r="4" class="fa-lens-in"/>
+    </g>
+    <circle cx="-34" cy="-60" r="5" class="fa-rec"/>
+  </g></g><line x1="250" y1="142" x2="250" y2="288" class="fa-sep"/><text x="270" y="166" class="fa-num">01</text><rect x="314" y="146" width="101" height="28" rx="14" class="fa-pill"/><text x="364.5" y="166" class="fa-pill-t">CAPTURE</text><text x="270" y="214" class="fa-name">Camera</text><text x="270" y="246" class="fa-sub">Trackside video feed</text><circle cx="276" cy="276" r="5" class="fa-tag-dot"/><text x="290" y="282" class="fa-tag">Video frames</text></g>
+<g class="fa-card" style="--accent:#34d399"><rect x="19" y="345" width="562" height="200" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="1s" repeatCount="indefinite"/></rect><rect x="24" y="350" width="552" height="190" rx="16" fill="url(#fat-card)" class="fa-card-bg"/><path d="M40 351.5 H560" class="fa-card-top"/><g transform="translate(142 449.0) scale(0.86)">
+  <g class="fa-dev">
+    <rect x="-92" y="-66" width="184" height="132" rx="14" class="fa-box"/>
+    <g class="fa-vents"><line x1="-74" y1="-48" x2="-46" y2="-48"/><line x1="-74" y1="-40" x2="-46" y2="-40"/><line x1="-74" y1="-32" x2="-46" y2="-32"/></g>
+    <rect x="-30" y="-30" width="60" height="60" rx="7" class="fa-chip"/>
+    <g class="fa-pins"><line x1="-18" y1="-36" x2="-18" y2="-30"/><line x1="-18" y1="30" x2="-18" y2="36"/><line x1="-6" y1="-36" x2="-6" y2="-30"/><line x1="-6" y1="30" x2="-6" y2="36"/><line x1="6" y1="-36" x2="6" y2="-30"/><line x1="6" y1="30" x2="6" y2="36"/><line x1="18" y1="-36" x2="18" y2="-30"/><line x1="18" y1="30" x2="18" y2="36"/><line x1="-36" y1="-18" x2="-30" y2="-18"/><line x1="30" y1="-18" x2="36" y2="-18"/><line x1="-36" y1="-6" x2="-30" y2="-6"/><line x1="30" y1="-6" x2="36" y2="-6"/><line x1="-36" y1="6" x2="-30" y2="6"/><line x1="30" y1="6" x2="36" y2="6"/><line x1="-36" y1="18" x2="-30" y2="18"/><line x1="30" y1="18" x2="36" y2="18"/></g>
+    <rect x="-18" y="-18" width="36" height="36" rx="4" class="fa-core"/>
+    <text x="0" y="5" class="fa-chip-t">I/O</text>
+    <circle cx="56" cy="-44" r="16" class="fa-fan"/>
+    <g class="fa-fan-blades" transform="translate(56 -44)"><path d="M0 0 L0 -12 A12 12 0 0 1 10 -6 Z"/><path d="M0 0 L10 6 A12 12 0 0 1 -1 12 Z"/><path d="M0 0 L-10 6 A12 12 0 0 1 -10 -6 Z"/></g>
+    <circle cx="48" cy="46" r="4" class="fa-led"/><circle cx="62" cy="46" r="4" class="fa-led fa-led--2"/><circle cx="76" cy="46" r="4" class="fa-led fa-led--3"/>
+  </g></g><line x1="250" y1="372" x2="250" y2="518" class="fa-sep"/><text x="270" y="396" class="fa-num">02</text><rect x="314" y="376" width="68" height="28" rx="14" class="fa-pill"/><text x="348.0" y="396" class="fa-pill-t">EDGE</text><text x="270" y="444" class="fa-name">Edge device</text><text x="270" y="476" class="fa-sub">Collects frames on site</text><circle cx="276" cy="506" r="5" class="fa-tag-dot"/><text x="290" y="512" class="fa-tag">No GPU on site</text></g>
+<g class="fa-card" style="--accent:#fbbf24"><rect x="19" y="711" width="562" height="200" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="2s" repeatCount="indefinite"/></rect><rect x="24" y="716" width="552" height="190" rx="16" fill="url(#fat-card)" class="fa-card-bg"/><path d="M40 717.5 H560" class="fa-card-top"/><g transform="translate(142 815.0) scale(0.86)">
+  <g class="fa-cloud">
+    <path d="M-72 46 C-112 46 -112 -8 -72 -10 C-70 -56 -6 -70 14 -34 C40 -62 96 -48 88 -4 C120 0 118 46 82 46 Z" class="fa-cloud-shape"/>
+    <rect x="-24" y="-25" width="48" height="42" rx="6" class="fa-chip fa-chip--aws"/>
+    <g class="fa-pins fa-pins--aws"><line x1="-12" y1="-30" x2="-12" y2="-25"/><line x1="-12" y1="17" x2="-12" y2="22"/><line x1="0" y1="-30" x2="0" y2="-25"/><line x1="0" y1="17" x2="0" y2="22"/><line x1="12" y1="-30" x2="12" y2="-25"/><line x1="12" y1="17" x2="12" y2="22"/><line x1="-29" y1="-16" x2="-24" y2="-16"/><line x1="24" y1="-16" x2="29" y2="-16"/><line x1="-29" y1="-4" x2="-24" y2="-4"/><line x1="24" y1="-4" x2="29" y2="-4"/><line x1="-29" y1="8" x2="-24" y2="8"/><line x1="24" y1="8" x2="29" y2="8"/></g>
+    <rect x="-14" y="-15" width="28" height="22" rx="3" class="fa-core fa-core--aws"/>
+    <text x="0" y="0" class="fa-chip-t">GPU</text>
+    <text x="0" y="38" class="fa-aws-s">AWS</text>
+    <g class="fa-cloud-dots"><circle cx="-62" cy="30" r="3.5"/><circle cx="-50" cy="30" r="3.5"/><circle cx="-38" cy="30" r="3.5"/></g>
+  </g></g><line x1="250" y1="738" x2="250" y2="884" class="fa-sep"/><text x="270" y="762" class="fa-num">03</text><rect x="314" y="742" width="79" height="28" rx="14" class="fa-pill"/><text x="353.5" y="762" class="fa-pill-t">INFER</text><text x="270" y="810" class="fa-name">GPU on AWS</text><text x="270" y="842" class="fa-sub">Docker · NVIDIA · CUDA</text><circle cx="276" cy="872" r="5" class="fa-tag-dot"/><text x="290" y="878" class="fa-tag">GPU inference</text></g>
+<g class="fa-card" style="--accent:#a78bfa"><rect x="19" y="941" width="562" height="200" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="3s" repeatCount="indefinite"/></rect><rect x="24" y="946" width="552" height="190" rx="16" fill="url(#fat-card)" class="fa-card-bg"/><path d="M40 947.5 H560" class="fa-card-top"/><g transform="translate(142 1045.0) scale(0.86)">
+  <g class="fa-ana">
+    <rect x="-88" y="-64" width="176" height="128" rx="10" class="fa-box"/>
+    <rect x="-76" y="-52" width="152" height="104" rx="6" class="fa-screen"/>
+    <path d="M-30 52 L-6 -30 M30 52 L6 -30" class="fa-track"/>
+    <path d="M-22 26 L22 26 M-16 4 L16 4 M-11 -14 L11 -14" class="fa-track fa-track--thin"/>
+    <g class="fa-det">
+      <rect x="-24" y="-44" width="48" height="40" rx="3" class="fa-bbox"/>
+      <rect x="-24" y="-56" width="40" height="12" rx="2" class="fa-bbox-tag"/>
+      <text x="-20" y="-47" class="fa-tag-t">train</text>
+    </g>
+    <g class="fa-det fa-det--2">
+      <rect x="34" y="4" width="32" height="40" rx="3" class="fa-bbox fa-bbox--amber"/>
+    </g>
+    <g class="fa-corners"><path d="M-70 -36 V-46 H-60 M60 -46 H70 -36 M70 36 V46 H60 M-60 46 H-70 V36"/></g>
+    <rect x="-76" y="-52" width="152" height="3" class="fa-scan"/>
+  </g></g><line x1="250" y1="968" x2="250" y2="1114" class="fa-sep"/><text x="270" y="992" class="fa-num">04</text><rect x="314" y="972" width="101" height="28" rx="14" class="fa-pill"/><text x="364.5" y="992" class="fa-pill-t">ANALYSE</text><text x="270" y="1040" class="fa-name">AI analytics</text><text x="270" y="1072" class="fa-sub">Per-frame detection</text><circle cx="276" cy="1102" r="5" class="fa-tag-dot"/><text x="290" y="1108" class="fa-tag">Model output</text></g>
+<g class="fa-card" style="--accent:#60a5fa"><rect x="19" y="1171" width="562" height="200" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="4s" repeatCount="indefinite"/></rect><rect x="24" y="1176" width="552" height="190" rx="16" fill="url(#fat-card)" class="fa-card-bg"/><path d="M40 1177.5 H560" class="fa-card-top"/><g transform="translate(142 1275.0) scale(0.86)">
+  <g class="fa-dash">
+    <rect x="-96" y="-68" width="192" height="118" rx="10" class="fa-box"/>
+    <rect x="-86" y="-58" width="172" height="98" rx="5" class="fa-screen"/>
+    <rect x="-86" y="-58" width="172" height="14" rx="5" class="fa-dash-head"/>
+    <circle cx="-76" cy="-51" r="3" class="fa-dot"/><circle cx="-66" cy="-51" r="3" class="fa-dot"/>
+    <g><rect x="-70" y="2" width="10" height="22" rx="2" class="fa-bar fa-bar--0"/><rect x="-54" y="-10" width="10" height="34" rx="2" class="fa-bar fa-bar--1"/><rect x="-38" y="6" width="10" height="18" rx="2" class="fa-bar fa-bar--2"/><rect x="-22" y="-16" width="10" height="40" rx="2" class="fa-bar fa-bar--3"/><rect x="-6" y="-4" width="10" height="28" rx="2" class="fa-bar fa-bar--4"/></g>
+    <line x1="-74" y1="26" x2="2" y2="26" class="fa-axis"/>
+    <polyline points="12,14 26,4 40,10 54,-14 70,-22" class="fa-line"/>
+    <circle cx="70" cy="-22" r="4" class="fa-line-dot"/>
+    <rect x="12" y="-36" width="60" height="9" rx="4" class="fa-alert"/>
+    <path d="M-12 50 L-20 66 H20 L12 50" class="fa-stand"/>
+    <g class="fa-user" transform="translate(86 42)">
+      <circle cx="0" cy="-8" r="11" class="fa-user-c"/>
+      <path d="M-18 22 C-18 6 18 6 18 22 Z" class="fa-user-c"/>
+    </g>
+  </g></g><line x1="250" y1="1198" x2="250" y2="1344" class="fa-sep"/><text x="270" y="1222" class="fa-num">05</text><rect x="314" y="1202" width="68" height="28" rx="14" class="fa-pill"/><text x="348.0" y="1222" class="fa-pill-t">VIEW</text><text x="270" y="1270" class="fa-name">User dashboard</text><text x="270" y="1302" class="fa-sub">Results and alerts</text><circle cx="276" cy="1332" r="5" class="fa-tag-dot"/><text x="290" y="1338" class="fa-tag">For the user</text></g>
+<circle cx="142" cy="310" r="5" class="fa-port"/>
+<circle cx="142" cy="540" r="5" class="fa-port"/>
+<circle cx="142" cy="906" r="5" class="fa-port"/>
+<circle cx="142" cy="1136" r="5" class="fa-port"/>
+<circle cx="142" cy="350" r="5" class="fa-port"/>
+<circle cx="142" cy="716" r="5" class="fa-port"/>
+<circle cx="142" cy="946" r="5" class="fa-port"/>
+<circle cx="142" cy="1176" r="5" class="fa-port"/>
+<rect x="127" y="540" width="30" height="176" class="fa-tunnel"/><g transform="translate(206 620.0) scale(1.25)"><circle r="17" class="fa-lock-bg"/><path d="M-5 -3 V-7 A5 5 0 0 1 5 -7 V-3" class="fa-lock-shackle"/><rect x="-8" y="-3" width="16" height="12" rx="2.5" class="fa-lock-body"/></g><text x="234" y="618.0" class="fa-vpn-t fa-vpn-t--tall">SITE-TO-SITE VPN</text><text x="234" y="644.0" class="fa-vpn-sub">Encrypted · private path</text>
+<use href="#fat-frame" x="125" y="318.0" width="34" height="24" class="fa-static"/>
+<use href="#fat-frame" x="125" y="616.0" width="34" height="24" class="fa-static"/>
+<use href="#fat-frame" x="125" y="914.0" width="34" height="24" class="fa-static"/>
+<use href="#fat-result" x="125" y="1144.0" width="34" height="24" class="fa-static"/>
+</svg>
+            <figcaption><span class="badge badge--illus">Illustration</span> Concept of the data flow, not footage from the project. Frames leave the site only through the site-to-site VPN; the GPU runs on AWS.</figcaption>
           </figure>
 
           <div class="case__body">
@@ -270,20 +516,19 @@
 
             <div class="case__cols">
               <dl class="case__facts">
-                <div><dt>The problem</dt><dd>A video-analytics application had to analyse railway camera footage on-site, on the team’s own hardware. The AI model needs a graphics card (GPU) to process frames fast enough, and getting containerized software to use that GPU reliably — and to notice when it stalls — takes careful setup.</dd></div>
-                <div><dt>The result</dt><dd>A working on-site deployment running GPU inference in Docker, with monitoring in place; a separate test environment for trying changes before they reach site; and a documented path toward production Kubernetes.</dd></div>
+                <div><dt>The problem</dt><dd>A video-analytics application had to analyse railway camera footage without exposing the site’s camera network. The site has no GPU, so frames are sent from an on-site edge device through a site-to-site VPN to a GPU instance on AWS. The AI model needs that GPU to process frames fast enough, and getting containerized software to use that GPU reliably — and to notice when it stalls — takes careful setup.</dd></div>
+                <div><dt>The result</dt><dd>A working deployment where frames reach AWS only through the encrypted site-to-site VPN and GPU inference runs in Docker, with monitoring in place; a separate Kubernetes test environment for trying changes before they go live; and a documented path toward production Kubernetes.</dd></div>
               </dl>
               <div class="case__facts">
                 <p class="case__dt">What I did</p>
                 <ul>
-                  <li><strong>On-site deployment:</strong> deployed the containerized video application with Docker on the on-site GPU machine.</li>
+                  <li><strong>Cloud GPU deployment:</strong> deployed the containerized video application with Docker on a GPU instance in AWS, which receives frames from site over the site-to-site VPN.</li>
                   <li><strong>GPU access:</strong> configured the NVIDIA container runtime and matched CUDA versions (NVIDIA’s GPU computing toolkit) so containers could use the GPU.</li>
                   <li><strong>GPU allocation:</strong> assigned GPUs to workloads so inference got the capacity it needed.</li>
                   <li><strong>Monitoring:</strong> set up Prometheus to collect metrics and Grafana to display them.</li>
-                  <li><strong>Test bench:</strong> built a K3s workstation — a lightweight Kubernetes setup — for development and testing.</li>
-                  <li><strong>Investigation:</strong> looked into streaming camera feeds (RTSP) to AWS.</li>
+                  <li><strong>Test environment:</strong> set up a Kubernetes (k8s) environment for development and testing.</li>
                 </ul>
-                <div class="case__stack"><p class="case__dt">Stack</p><ul class="chips" aria-label="Tools used"><li>Docker</li><li>NVIDIA container runtime</li><li>CUDA</li><li>K3s</li><li>Prometheus</li><li>Grafana</li><li>Ubuntu</li></ul></div>
+                <div class="case__stack"><p class="case__dt">Stack</p><ul class="chips" aria-label="Tools used"><li>Docker</li><li>NVIDIA container runtime</li><li>CUDA</li><li>AWS GPU instance</li><li>Site-to-site VPN</li><li>Kubernetes</li><li>Prometheus</li><li>Grafana</li><li>Ubuntu</li></ul></div>
               </div>
             </div>
 
@@ -291,90 +536,84 @@
               <p class="badge badge--diagram">Architecture diagram · simplified</p>
               <!-- Wide version -->
               <svg class="diagram__svg diagram__svg--wide" viewBox="0 0 960 440" role="img" aria-labelledby="arch-w-title arch-w-desc">
-                <title id="arch-w-title">On-site GPU video-analytics architecture</title>
-                <desc id="arch-w-desc">A camera feed sends video frames over RTSP to a containerized video application on an on-site GPU host running Docker. The application passes frames to GPU inference using the NVIDIA runtime and CUDA, which produces analytics output. In a separate monitoring branch, Prometheus collects metrics from the application and the GPU, and Grafana queries Prometheus for dashboards. A dotted path from the camera to AWS shows that cloud RTSP connectivity was investigated, not deployed.</desc>
+                <title id="arch-w-title">Railway video analytics: site to AWS over a site-to-site VPN</title>
+                <desc id="arch-w-desc">On the railway site, a trackside camera sends video frames to an edge device; there is no GPU on site. The edge device sends the frames through an encrypted site-to-site VPN to AWS. In AWS, a containerized video application on a GPU instance running Docker passes frames to GPU inference using the NVIDIA runtime and CUDA, which produces analytics output for the user dashboard. Prometheus collects application and GPU metrics and Grafana queries Prometheus for dashboards.</desc>
                 <defs>
                   <marker id="aw-main" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-main" /></marker>
                   <marker id="aw-mon" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-mon" /></marker>
-                  <marker id="aw-inv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-inv" /></marker>
-                </defs>
-                <rect class="d-bound" x="214" y="56" width="510" height="330" rx="14" />
-                <text class="d-tag" x="234" y="82">ON-SITE GPU HOST · DOCKER · DEPLOYED</text>
-
-                <g class="d-node"><rect x="20" y="112" width="150" height="70" rx="10" /><text class="d-title" x="95" y="142" text-anchor="middle">Camera feed</text><text class="d-sub" x="95" y="164" text-anchor="middle">trackside camera</text></g>
-                <g class="d-node"><rect x="244" y="112" width="190" height="70" rx="10" /><text class="d-title" x="339" y="142" text-anchor="middle">Video application</text><text class="d-sub" x="339" y="164" text-anchor="middle">container</text></g>
-                <g class="d-node d-node--accent"><rect x="504" y="112" width="190" height="70" rx="10" /><text class="d-title" x="599" y="142" text-anchor="middle">GPU inference</text><text class="d-sub" x="599" y="164" text-anchor="middle">NVIDIA runtime · CUDA</text></g>
-                <g class="d-node"><rect x="770" y="112" width="170" height="70" rx="10" /><text class="d-title" x="855" y="142" text-anchor="middle">Analytics output</text><text class="d-sub" x="855" y="164" text-anchor="middle">results from model</text></g>
-
-                <path class="d-arrow" d="M170 147 H240" marker-end="url(#aw-main)" /><text class="d-elabel" x="205" y="137" text-anchor="middle">RTSP</text>
-                <path class="d-arrow" d="M434 147 H500" marker-end="url(#aw-main)" /><text class="d-elabel" x="469" y="137" text-anchor="middle">frames</text>
-                <path class="d-arrow" d="M694 147 H766" marker-end="url(#aw-main)" /><text class="d-elabel" x="732" y="137" text-anchor="middle">results</text>
-
+                  <marker id="aw-vpn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-vpn" /></marker>
+                  </defs>
+                <rect class="d-bound" x="10" y="56" width="184" height="330" rx="14" />
+                <text class="d-tag" x="24" y="82">ON-SITE · NO GPU</text>
+                <rect class="d-bound d-bound--aws" x="238" y="56" width="712" height="330" rx="14" />
+                <text class="d-tag" x="256" y="82">AWS · GPU INSTANCE · DOCKER</text>
+                <g class="d-node"><rect x="24" y="112" width="156" height="70" rx="10" /><text class="d-title" x="102" y="142" text-anchor="middle">Camera feed</text><text class="d-sub" x="102" y="164" text-anchor="middle">trackside camera</text></g>
+                <g class="d-node"><rect x="24" y="290" width="156" height="70" rx="10" /><text class="d-title" x="102" y="320" text-anchor="middle">Edge device</text><text class="d-sub" x="102" y="342" text-anchor="middle">collects frames</text></g>
+                <path class="d-arrow" d="M102 182 V286" marker-end="url(#aw-main)" /><text class="d-elabel" x="110" y="240">frames</text>
+                <path class="d-arrow d-arrow--vpn" d="M180 325 H214 V147 H254" marker-end="url(#aw-vpn)" />
+                <text class="d-elabel d-elabel--vpn" transform="translate(228 236) rotate(-90)" text-anchor="middle">site-to-site VPN</text>
+                <g class="d-node"><rect x="258" y="112" width="180" height="70" rx="10" /><text class="d-title" x="348" y="142" text-anchor="middle">Video application</text><text class="d-sub" x="348" y="164" text-anchor="middle">container</text></g>
+                <g class="d-node d-node--accent"><rect x="500" y="112" width="190" height="70" rx="10" /><text class="d-title" x="595" y="142" text-anchor="middle">GPU inference</text><text class="d-sub" x="595" y="164" text-anchor="middle">NVIDIA runtime · CUDA</text></g>
+                <g class="d-node"><rect x="756" y="112" width="180" height="70" rx="10" /><text class="d-title" x="846" y="142" text-anchor="middle">Analytics output</text><text class="d-sub" x="846" y="164" text-anchor="middle">to user dashboard</text></g>
+                <path class="d-arrow" d="M438 147 H496" marker-end="url(#aw-main)" /><text class="d-elabel" x="467" y="137" text-anchor="middle">frames</text>
+                <path class="d-arrow" d="M690 147 H752" marker-end="url(#aw-main)" /><text class="d-elabel" x="721" y="137" text-anchor="middle">results</text>
                 <!-- monitoring branch -->
-                <text class="d-tag d-tag--mon" x="234" y="377">MONITORING BRANCH</text>
-                <g class="d-node d-node--mon"><rect x="244" y="290" width="190" height="70" rx="10" /><text class="d-title" x="339" y="320" text-anchor="middle">Prometheus</text><text class="d-sub" x="339" y="342" text-anchor="middle">collects metrics</text></g>
-                <g class="d-node d-node--mon"><rect x="504" y="290" width="190" height="70" rx="10" /><text class="d-title" x="599" y="320" text-anchor="middle">Grafana</text><text class="d-sub" x="599" y="342" text-anchor="middle">dashboards</text></g>
-                <path class="d-arrow d-arrow--mon" d="M300 182 V286" marker-end="url(#aw-mon)" />
-                <text class="d-elabel" x="308" y="268">app metrics</text>
+                <text class="d-tag d-tag--mon" x="258" y="377">MONITORING BRANCH</text>
+                <g class="d-node d-node--mon"><rect x="258" y="290" width="180" height="70" rx="10" /><text class="d-title" x="348" y="320" text-anchor="middle">Prometheus</text><text class="d-sub" x="348" y="342" text-anchor="middle">collects metrics</text></g>
+                <g class="d-node d-node--mon"><rect x="500" y="290" width="190" height="70" rx="10" /><text class="d-title" x="595" y="320" text-anchor="middle">Grafana</text><text class="d-sub" x="595" y="342" text-anchor="middle">dashboards</text></g>
+                <path class="d-arrow d-arrow--mon" d="M310 182 V286" marker-end="url(#aw-mon)" />
+                <text class="d-elabel" x="318" y="268">app metrics</text>
                 <path class="d-arrow d-arrow--mon" d="M640 182 V230 H400 V286" marker-end="url(#aw-mon)" />
                 <text class="d-elabel" x="648" y="214">GPU metrics</text>
-                <path class="d-arrow d-arrow--mon" d="M500 325 H438" marker-end="url(#aw-mon)" /><text class="d-elabel" x="469" y="315" text-anchor="middle">queries</text>
-
-                <!-- investigation -->
-                <g class="d-node d-node--inv"><rect x="20" y="290" width="150" height="70" rx="10" /><text class="d-title" x="95" y="320" text-anchor="middle">AWS</text><text class="d-sub" x="95" y="342" text-anchor="middle">investigated only</text></g>
-                <path class="d-arrow d-arrow--inv" d="M95 182 V286" marker-end="url(#aw-inv)" />
-                <text class="d-elabel" x="103" y="240">RTSP to cloud</text>
-
+                <path class="d-arrow d-arrow--mon" d="M496 325 H442" marker-end="url(#aw-mon)" /><text class="d-elabel" x="469" y="315" text-anchor="middle">queries</text>
                 <!-- legend -->
                 <g class="d-legend" transform="translate(20 414)">
-                  <line class="d-arrow" x1="0" y1="0" x2="28" y2="0" /><text x="36" y="4">deployed data path</text>
-                  <line class="d-arrow d-arrow--mon" x1="200" y1="0" x2="228" y2="0" /><text x="236" y="4">monitoring</text>
-                  <line class="d-arrow d-arrow--inv" x1="350" y1="0" x2="378" y2="0" /><text x="386" y="4">investigated, not deployed</text>
+                  <line class="d-arrow" x1="0" y1="0" x2="28" y2="0" /><text x="36" y="4">data path</text>
+                  <line class="d-arrow d-arrow--vpn" x1="150" y1="0" x2="178" y2="0" /><text x="186" y="4">site-to-site VPN (encrypted)</text>
+                  <line class="d-arrow d-arrow--mon" x1="420" y1="0" x2="448" y2="0" /><text x="456" y="4">monitoring</text>
                 </g>
               </svg>
-
               <!-- Tall version (narrow screens) -->
               <svg class="diagram__svg diagram__svg--tall" viewBox="0 0 360 800" role="img" aria-labelledby="arch-t-title arch-t-desc">
-                <title id="arch-t-title">On-site GPU video-analytics architecture</title>
-                <desc id="arch-t-desc">Top to bottom: camera feed, then over RTSP to a video application container on the on-site Docker GPU host, then GPU inference with the NVIDIA runtime and CUDA, then analytics output. A monitoring branch sends metrics to Prometheus, which Grafana queries for dashboards. A dotted line from the camera to AWS shows cloud RTSP connectivity was investigated, not deployed.</desc>
+                <title id="arch-t-title">Railway video analytics: site to AWS over a site-to-site VPN</title>
+                <desc id="arch-t-desc">Top to bottom: on the railway site, the camera feed goes to an edge device; there is no GPU on site. Frames travel through an encrypted site-to-site VPN to AWS, where a video application container on a GPU instance running Docker passes frames to GPU inference with the NVIDIA runtime and CUDA, which produces analytics output. A monitoring branch sends metrics to Prometheus, which Grafana queries for dashboards.</desc>
                 <defs>
                   <marker id="at-main" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-main" /></marker>
                   <marker id="at-mon" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-mon" /></marker>
-                  <marker id="at-inv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-inv" /></marker>
-                </defs>
-                <g class="d-node"><rect x="44" y="12" width="236" height="62" rx="10" /><text class="d-title" x="162" y="40" text-anchor="middle">Camera feed</text><text class="d-sub" x="162" y="61" text-anchor="middle">trackside camera</text></g>
-
-                <rect class="d-bound" x="32" y="112" width="268" height="262" rx="14" />
-                <text class="d-tag" x="46" y="134">ON-SITE GPU HOST · DOCKER</text>
-                <path class="d-arrow" d="M162 74 V158" marker-end="url(#at-main)" /><text class="d-elabel" x="172" y="98">RTSP</text>
-                <g class="d-node"><rect x="58" y="162" width="208" height="62" rx="10" /><text class="d-title" x="162" y="190" text-anchor="middle">Video application</text><text class="d-sub" x="162" y="211" text-anchor="middle">container</text></g>
-                <path class="d-arrow" d="M162 224 V284" marker-end="url(#at-main)" /><text class="d-elabel" x="172" y="258">frames</text>
-                <g class="d-node d-node--accent"><rect x="58" y="288" width="208" height="62" rx="10" /><text class="d-title" x="162" y="316" text-anchor="middle">GPU inference</text><text class="d-sub" x="162" y="337" text-anchor="middle">NVIDIA runtime · CUDA</text></g>
-                <path class="d-arrow" d="M162 350 V412" marker-end="url(#at-main)" /><text class="d-elabel" x="172" y="394">results</text>
-                <g class="d-node"><rect x="44" y="416" width="236" height="58" rx="10" /><text class="d-title" x="162" y="442" text-anchor="middle">Analytics output</text><text class="d-sub" x="162" y="462" text-anchor="middle">results from model</text></g>
-
-                <text class="d-tag d-tag--mon" x="44" y="512">MONITORING BRANCH</text>
-                <path class="d-arrow d-arrow--mon" d="M300 243 H332 V555 H284" marker-end="url(#at-mon)" /><text class="d-elabel" x="326" y="500" text-anchor="end">metrics</text>
-                <g class="d-node d-node--mon"><rect x="44" y="526" width="236" height="58" rx="10" /><text class="d-title" x="162" y="552" text-anchor="middle">Prometheus</text><text class="d-sub" x="162" y="572" text-anchor="middle">collects metrics</text></g>
-                <path class="d-arrow d-arrow--mon" d="M162 630 V588" marker-end="url(#at-mon)" /><text class="d-elabel" x="172" y="614">queries</text>
-                <g class="d-node d-node--mon"><rect x="44" y="632" width="236" height="58" rx="10" /><text class="d-title" x="162" y="658" text-anchor="middle">Grafana</text><text class="d-sub" x="162" y="678" text-anchor="middle">dashboards</text></g>
-
-                <path class="d-arrow d-arrow--inv" d="M44 43 H16 V749 H40" marker-end="url(#at-inv)" /><text class="d-elabel" transform="translate(27 420) rotate(-90)" text-anchor="middle">RTSP to cloud · investigated</text>
-                <g class="d-node d-node--inv"><rect x="44" y="720" width="236" height="58" rx="10" /><text class="d-title" x="162" y="746" text-anchor="middle">AWS</text><text class="d-sub" x="162" y="766" text-anchor="middle">investigated only</text></g>
+                  <marker id="at-vpn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-vpn" /></marker>
+                  </defs>
+                <rect class="d-bound" x="32" y="6" width="268" height="196" rx="14" />
+                <text class="d-tag" x="46" y="28">ON-SITE · NO GPU</text>
+                <g class="d-node"><rect x="58" y="40" width="208" height="54" rx="10" /><text class="d-title" x="162" y="63" text-anchor="middle">Camera feed</text><text class="d-sub" x="162" y="82" text-anchor="middle">trackside camera</text></g>
+                <path class="d-arrow" d="M162 94 V128" marker-end="url(#at-main)" /><text class="d-elabel" x="172" y="116">frames</text>
+                <g class="d-node"><rect x="58" y="132" width="208" height="54" rx="10" /><text class="d-title" x="162" y="155" text-anchor="middle">Edge device</text><text class="d-sub" x="162" y="174" text-anchor="middle">collects frames</text></g>
+                <path class="d-arrow d-arrow--vpn" d="M162 186 V274" marker-end="url(#at-vpn)" /><text class="d-elabel d-elabel--vpn" x="174" y="236">site-to-site VPN</text>
+                <rect class="d-bound d-bound--aws" x="32" y="244" width="268" height="548" rx="14" />
+                <text class="d-tag" x="46" y="266">AWS</text><text class="d-tag" x="286" y="266" text-anchor="end">GPU INSTANCE</text>
+                <g class="d-node"><rect x="58" y="278" width="208" height="54" rx="10" /><text class="d-title" x="162" y="301" text-anchor="middle">Video application</text><text class="d-sub" x="162" y="320" text-anchor="middle">container</text></g>
+                <path class="d-arrow" d="M162 332 V366" marker-end="url(#at-main)" /><text class="d-elabel" x="172" y="354">frames</text>
+                <g class="d-node d-node--accent"><rect x="58" y="370" width="208" height="54" rx="10" /><text class="d-title" x="162" y="393" text-anchor="middle">GPU inference</text><text class="d-sub" x="162" y="412" text-anchor="middle">NVIDIA runtime · CUDA</text></g>
+                <path class="d-arrow" d="M162 424 V458" marker-end="url(#at-main)" /><text class="d-elabel" x="172" y="446">results</text>
+                <g class="d-node"><rect x="58" y="462" width="208" height="54" rx="10" /><text class="d-title" x="162" y="485" text-anchor="middle">Analytics output</text><text class="d-sub" x="162" y="504" text-anchor="middle">to user dashboard</text></g>
+                <text class="d-tag d-tag--mon" x="58" y="552">MONITORING BRANCH</text>
+                <path class="d-arrow d-arrow--mon" d="M266 397 H286 V611 H270" marker-end="url(#at-mon)" /><text class="d-elabel" x="282" y="540" text-anchor="end">metrics</text>
+                <g class="d-node d-node--mon"><rect x="58" y="584" width="208" height="54" rx="10" /><text class="d-title" x="162" y="607" text-anchor="middle">Prometheus</text><text class="d-sub" x="162" y="626" text-anchor="middle">collects metrics</text></g>
+                <path class="d-arrow d-arrow--mon" d="M162 694 V642" marker-end="url(#at-mon)" /><text class="d-elabel" x="172" y="672">queries</text>
+                <g class="d-node d-node--mon"><rect x="58" y="696" width="208" height="54" rx="10" /><text class="d-title" x="162" y="719" text-anchor="middle">Grafana</text><text class="d-sub" x="162" y="738" text-anchor="middle">dashboards</text></g>
               </svg>
-              <figcaption>Simplified view of the deployed on-site setup. Solid arrows are the live data path, dashed arrows are monitoring, and the dotted path to AWS was investigated but not deployed.</figcaption>
+              <figcaption>Simplified view of the deployed setup. Frames leave the site only through the site-to-site VPN (amber); solid arrows are the data path and dashed arrows are monitoring.</figcaption>
             </figure>
 
             <ul class="env-list" aria-label="Environments and their status">
               <li class="env env--live">
                 <p class="env__status">Deployed</p>
-                <h4>On-site Docker host</h4>
-                <p>The running deployment: the video application and GPU inference in Docker containers, with Prometheus and Grafana monitoring.</p>
+                <h4>AWS GPU instance</h4>
+                <p>The running deployment: frames arrive from site over the site-to-site VPN, and the video application and GPU inference run in Docker containers, with Prometheus and Grafana monitoring.</p>
               </li>
               <li class="env env--test">
                 <p class="env__status">Development &amp; testing</p>
-                <h4>K3s workstation</h4>
-                <p>A lightweight Kubernetes environment on a GPU workstation, used to develop and test changes away from the live site.</p>
+                <h4>Kubernetes test environment</h4>
+                <p>A Kubernetes (k8s) environment used to develop and test changes before they reach the live deployment.</p>
               </li>
               <li class="env env--plan">
                 <p class="env__status">Planned</p>
@@ -516,6 +755,65 @@
             <li><h4>Hardware sizing &amp; vendors</h4><p>Sized GPU hardware for workloads and coordinated with vendors on requirements.</p></li>
           </ul>
         </section>
+
+        <!-- Freelance projects -->
+        <section class="freelance" aria-labelledby="freelance-title">
+          <div class="freelance__head">
+            <p class="eyebrow eyebrow--dark">Client work</p>
+            <h3 id="freelance-title">Freelance projects</h3>
+          </div>
+          <ul class="fl-grid">
+            <li class="fl-card">
+              <div class="fl-card__top">
+                <span class="fl-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.1 4.5 4.5 0 0 0 7 18z"/><path d="M11 11.5v4l3-2z" class="fill"/></svg></span>
+                <div class="fl-card__heading">
+                  <p class="fl-card__client">Client 1</p>
+                  <h4>Web app on Google Cloud Run, provisioned with Terraform</h4>
+                </div>
+                <span class="fl-card__num mono" aria-hidden="true">01</span>
+              </div>
+              <ol class="fl-flow" aria-label="Delivery flow"><li>React + Spring Boot</li><li>Docker</li><li>GCR</li><li>Cloud Run</li><li>Custom domain</li></ol>
+              <div class="fl-card__body">
+                <p class="fl-card__lede">Took a React front end and a Spring Boot back end from source to a live domain on Google Cloud.</p>
+                <ul class="fl-card__list"><li>Built Docker images for the React and Spring Boot apps and pushed them to Google Container Registry (GCR).</li><li>Deployed the images on Cloud Run and mapped the custom domain through GoDaddy DNS.</li><li>Maintained the Git repositories, branching and releases.</li><li>Configured build.xml and pom.xml so each environment builds with the right settings.</li><li>Provisioned the infrastructure with Terraform.</li></ul>
+                <ul class="chips" aria-label="Tools used"><li>GitHub</li><li>Docker</li><li>GCR</li><li>GCP Cloud Run</li><li>Terraform</li><li>GoDaddy DNS</li></ul>
+              </div>
+            </li>
+            <li class="fl-card">
+              <div class="fl-card__top">
+                <span class="fl-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M6.6 7.6l3.8 2.8M13.6 13.6l3.8 2.8"/><path d="M15 5h5M17.5 2.5V7.5"/></svg></span>
+                <div class="fl-card__heading">
+                  <p class="fl-card__client">Client 2</p>
+                  <h4>Jenkins builds and Docker images for a Spring Boot app</h4>
+                </div>
+                <span class="fl-card__num mono" aria-hidden="true">02</span>
+              </div>
+              <ol class="fl-flow" aria-label="Delivery flow"><li>GitHub</li><li>Jenkins + Maven</li><li>Docker image</li><li>Tag &amp; push</li><li>Containers</li></ol>
+              <div class="fl-card__body">
+                <p class="fl-card__lede">Kept the build and container workflow running for a Spring Boot application with SQL and HTML/CSS pages.</p>
+                <ul class="fl-card__list"><li>Created custom Docker images, tagged and pushed them, and maintained the running containers.</li><li>Configured Jenkins jobs and pipelines for the Maven builds.</li><li>Fixed build failures in the pipelines.</li></ul>
+                <ul class="chips" aria-label="Tools used"><li>Jenkins</li><li>Maven</li><li>GitHub</li><li>Docker</li><li>AWS</li></ul>
+              </div>
+            </li>
+            <li class="fl-card">
+              <div class="fl-card__top">
+                <span class="fl-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5L12 21l9-4.5"/></svg></span>
+                <div class="fl-card__heading">
+                  <p class="fl-card__client">Client 3</p>
+                  <h4>AWS web tier, MySQL and data uploads with Terraform</h4>
+                </div>
+                <span class="fl-card__num mono" aria-hidden="true">03</span>
+              </div>
+              <ol class="fl-flow" aria-label="Delivery flow"><li>Terraform</li><li>Load balancer</li><li>Auto Scaling · Nginx</li><li>EC2 + IAM role</li><li>RDS MySQL · S3</li></ol>
+              <div class="fl-card__body">
+                <p class="fl-card__lede">Set up the database, a load-balanced web tier and a data-upload job on AWS.</p>
+                <ul class="fl-card__list"><li>Created a MySQL database on Amazon RDS and connected to it from EC2 using an IAM role.</li><li>Wrote Terraform for an Auto Scaling group running Nginx behind a load balancer.</li><li>Automated uploading invoice data in CSV format to RDS and Amazon S3.</li></ul>
+                <ul class="chips" aria-label="Tools used"><li>Amazon RDS (MySQL)</li><li>EC2</li><li>IAM</li><li>Terraform</li><li>Auto Scaling</li><li>Load balancer</li><li>Nginx</li><li>Amazon S3</li></ul>
+              </div>
+            </li>
+          </ul>
+        </section>
+
       </div>
     </section>
 
@@ -534,7 +832,7 @@
             <p class="service__what">I find where the money goes and what you can safely cut.</p>
             <p class="service__dl">You get</p>
             <ul class="service__list">
-              <li>An inventory of your cloud resources</li>
+              <li>An inventory of your cloud resources across AWS, Google Cloud or Azure</li>
               <li>A utilization review: what’s idle, oversized or running when it doesn’t need to</li>
               <li>Cost recommendations, prioritized by savings and risk</li>
             </ul>
@@ -551,13 +849,13 @@
             </ul>
           </li>
           <li class="service">
-            <p class="service__q">“We need to run AI inference on our own hardware.”</p>
-            <p class="service__what">I get your models running on GPUs you own.</p>
+            <p class="service__q">“We need to run AI inference on video from our sites.”</p>
+            <p class="service__what">I get your models running on cloud GPUs, with site traffic kept private.</p>
             <p class="service__dl">You get</p>
             <ul class="service__list">
               <li>GPU sizing for your workload</li>
               <li>Container runtime configuration (NVIDIA runtime, CUDA)</li>
-              <li>An on-premises deployment plan</li>
+              <li>Secure site-to-cloud connectivity over a site-to-site VPN</li>
               <li>Monitoring for the host, GPUs and application</li>
             </ul>
           </li>
@@ -581,18 +879,22 @@
       <div class="container about">
         <div class="about__text">
           <p class="eyebrow eyebrow--dark">About</p>
-          <h2 id="about-title">Hands-on with the cloud and the hardware</h2>
-          <p>I joined TRIDE as a DevOps Engineer in May 2026. My work there spans cloud operations, database recovery, release engineering and hands-on GPU infrastructure — from reading the monthly AWS bill to configuring the runtime on a GPU workstation.</p>
-          <p>I like work where the result is easy to check: a lower bill, a release that runs the same way every time, a model that keeps running on the hardware it was meant for. I write down what I build, so the teams I work with can run it after I’m gone.</p>
+          <h2 id="about-title">Hands-on across multiple clouds, releases and GPU workloads</h2>
+          <p>I’m a DevOps engineer who works across AWS, Google Cloud and Microsoft Azure, covering cloud operations, release engineering, databases and GPU infrastructure — from reading the monthly AWS bill and cutting what isn’t needed, to configuring the NVIDIA runtime on a cloud GPU instance that analyses video sent from site over a VPN.</p>
+          <p>What I can take on for you: Jenkins pipelines that lint, test, scan and ship Docker images to Amazon ECR, ECS and EKS; infrastructure on AWS, Google Cloud and Azure provisioned with Terraform; GPU inference workloads in Docker and Kubernetes, monitored with Prometheus and Grafana; and PostgreSQL, MySQL and AWS RDS databases that are configured, maintained and backed up.</p>
+          <p>I like work where the result is easy to check: a lower bill, a release that runs the same way every time, a model that keeps processing frames without stalling. I write down what I build, so the teams I work with can run it after I’ve gone.</p>
+          <p>I’ve also delivered freelance projects end to end: a React and Spring Boot app on Google Cloud Run, Jenkins and Docker build pipelines, and an AWS web tier provisioned with Terraform.</p>
         </div>
         <div class="about__tools">
-          <h3>Tools, grouped by the work</h3>
+          <h3>Expertise, grouped by the work</h3>
           <dl class="tools">
-            <div><dt>Cloud operations</dt><dd>AWS (EC2, RDS, billing) · Google Cloud (budgets, API alerts) · Nginx · DNS</dd></div>
-            <div><dt>Release engineering</dt><dd>Git · Jenkins · SonarQube · Docker · Amazon ECR · Amazon ECS · Amazon EKS</dd></div>
-            <div><dt>GPU infrastructure</dt><dd>NVIDIA container runtime · CUDA · K3s · Kubernetes · Ubuntu</dd></div>
+            <div><dt>Cloud platforms</dt><dd>AWS (EC2, RDS, S3, IAM, Auto Scaling, load balancers, billing) · Google Cloud (Cloud Run, GCR, budgets, API alerts) · Microsoft Azure</dd></div>
+            <div><dt>Infrastructure as code</dt><dd>Terraform</dd></div>
+            <div><dt>Networking &amp; web</dt><dd>Nginx · DNS (including GoDaddy domain mapping) · site-to-site VPN</dd></div>
+            <div><dt>Release engineering</dt><dd>Git and GitHub · Jenkins · Maven · SonarQube · Docker · Amazon ECR · Amazon ECS · Amazon EKS</dd></div>
+            <div><dt>GPU infrastructure</dt><dd>NVIDIA container runtime · CUDA · AWS GPU instances · Kubernetes · Ubuntu</dd></div>
             <div><dt>Monitoring</dt><dd>Prometheus · Grafana</dd></div>
-            <div><dt>Databases &amp; recovery</dt><dd>PostgreSQL · AWS RDS (configuration and maintenance) · backups and restores · access control</dd></div>
+            <div><dt>Databases &amp; recovery</dt><dd>PostgreSQL · MySQL · AWS RDS (configuration and maintenance) · backups and restores · access control</dd></div>
           </dl>
         </div>
       </div>
@@ -613,13 +915,65 @@
           <ul class="contact__methods" id="contact-methods" aria-label="Ways to contact me" hidden></ul>
         </div>
 
+        <form class="cform" id="contact-form" novalidate hidden>
+          <p class="cform__head">Project request</p>
+          <p class="cform__note">Takes about a minute. It comes straight to my inbox and I reply by email.</p>
+          <div class="cform__grid">
+            <div class="cform__field">
+              <label for="cf-name">Name <span class="cform__req" aria-hidden="true">*</span></label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="cf-name-err">
+              <p class="cform__err" id="cf-name-err"></p>
+            </div>
+            <div class="cform__field">
+              <label for="cf-email">Work email <span class="cform__req" aria-hidden="true">*</span></label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="cf-email-err">
+              <p class="cform__err" id="cf-email-err"></p>
+            </div>
+            <div class="cform__field">
+              <label for="cf-company">Company <span class="cform__opt">optional</span></label>
+              <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="150">
+            </div>
+            <div class="cform__field">
+              <label for="cf-cloud">Where it runs</label>
+              <select id="cf-cloud" name="cloud">
+                <option>AWS</option><option>Google Cloud</option><option>Microsoft Azure</option><option>More than one cloud</option><option>On-premises / other</option><option selected>Not sure yet</option>
+              </select>
+            </div>
+            <div class="cform__field">
+              <label for="cf-service">What you need</label>
+              <select id="cf-service" name="service">
+                <option>Cloud cost review</option><option>Release automation (CI/CD)</option><option>GPU / AI workloads</option><option>Databases &amp; backups</option><option>Infrastructure as code</option><option selected>Something else</option>
+              </select>
+            </div>
+            <div class="cform__field">
+              <label for="cf-timeline">Timeline</label>
+              <select id="cf-timeline" name="timeline">
+                <option>As soon as possible</option><option>Within a month</option><option>In 1–3 months</option><option selected>Just exploring</option>
+              </select>
+            </div>
+            <div class="cform__field cform__field--full">
+              <label for="cf-message">What are you deploying? <span class="cform__req" aria-hidden="true">*</span></label>
+              <textarea id="cf-message" name="message" rows="5" maxlength="5000" required aria-describedby="cf-message-hint cf-message-err" placeholder="Your application, how it runs today, and what you need help with."></textarea>
+              <p class="cform__hint" id="cf-message-hint">A few sentences is enough.</p>
+              <p class="cform__err" id="cf-message-err"></p>
+            </div>
+            <div class="cform__hp" aria-hidden="true">
+              <label for="cf-website">Leave this empty</label>
+              <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+          </div>
+          <button class="btn btn--primary cform__submit" type="submit">Send request</button>
+          <p class="cform__privacy">Your details are used only to reply to you.</p>
+          <p class="cform__status" id="cf-status" role="status" aria-live="polite"></p>
+        </form>
+
         <div class="contact__template" id="contact-fallback">
           <p class="contact__tplhead">Inquiry template</p>
           <p class="contact__tplnote">Copy this and fill in the brackets so your first message has everything I need.</p>
           <pre id="inquiry-template" tabindex="0">Hi Sai Charan,
 
 Application: [what it does, main languages/frameworks]
-Current environment: [AWS / GCP / on-premises / GPUs, how it's deployed today]
+Current environment: [AWS / GCP / Azure / on-premises / GPUs, how it's deployed today]
 Problem: [what's not working or what you want to change]
 Timeline: [when you need it]
 
@@ -635,7 +989,7 @@ Thanks,
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <p>© <span id="year">2026</span> A. Sai Charan · DevOps Engineer · Hyderabad, India</p>
-      <p class="site-footer__note">Case studies describe my work as an employee of TRIDE. Client names are withheld. Illustrations are original and labeled; diagrams are simplified.</p>
+      <p class="site-footer__note">Featured case studies describe my work as a DevOps Engineer, with company and client names withheld. Freelance clients are anonymized too. Illustrations are original and labeled; diagrams are simplified.</p>
     </div>
   </footer>
 

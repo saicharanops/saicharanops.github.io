@@ -36,7 +36,11 @@
     Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) spy.observe(s); });
   }
 
-  if (reduce.matches || !hasIO) return;
+  if (reduce.matches || !hasIO) {
+    /* Freeze the illustration's built-in SVG animations (stage highlight). */
+    document.querySelectorAll(".flowart__svg").forEach(function (s) { if (s.pauseAnimations) { s.pauseAnimations(); if (s.setCurrentTime) s.setCurrentTime(0.5); } });
+    return;
+  }
   root.classList.add("motion-ok");
 
   /* Helper: run callbacks while an element is on screen. */
@@ -57,7 +61,7 @@
   /* ---------- Scroll reveal ---------- */
   var revealSel = [
     ".section-head", ".lifecycle__head", ".lifecycle__list > li", ".case", ".case-mini__head",
-    ".steps > li", ".more h3", ".more__grid > li", ".service", ".about__text", ".about__tools",
+    ".steps > li", ".more h3", ".more__grid > li", ".freelance__head", ".fl-grid > li", ".service", ".about__text", ".about__tools",
     ".contact__intro", ".contact__template", ".stat", ".env"
   ].join(",");
   document.querySelectorAll(revealSel).forEach(function (el) {
@@ -154,6 +158,19 @@
     }, { threshold: 0.15 });
   });
 
+  /* ---------- Frames-to-dashboard illustration ---------- */
+  document.querySelectorAll(".flowart").forEach(function (fig) {
+    var svgs = fig.querySelectorAll("svg");
+    svgs.forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+    whileVisible(fig, function () {
+      fig.classList.add("is-live");
+      svgs.forEach(function (s) { if (s.unpauseAnimations) s.unpauseAnimations(); });
+    }, function () {
+      fig.classList.remove("is-live");
+      svgs.forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+    }, { threshold: 0.15 });
+  });
+
   /* ---------- Jenkins pipeline walkthrough ---------- */
   var ci = document.querySelector("#case-cicd .diagram");
   var statusText = document.querySelector("#case-cicd .pipeline-status__text");
@@ -214,6 +231,20 @@
       function () { clearInterval(lcTimer); lcTimer = null; }, { threshold: 0.3 });
   }
 
+  /* ---------- Freelance cards: walk each delivery flow ---------- */
+  document.querySelectorAll(".fl-flow").forEach(function (flow, n) {
+    var steps = flow.querySelectorAll("li"), k = -1, t = null;
+    function tick() {
+      k = k >= steps.length ? -1 : k + 1;
+      steps.forEach(function (li, i) { li.classList.toggle("is-on", i === k); li.classList.toggle("is-past", i < k); });
+    }
+    var vis = false;
+    whileVisible(flow, function () {
+      vis = true;
+      setTimeout(function () { if (vis && !t) t = setInterval(tick, 900); }, n * 300);
+    }, function () { vis = false; clearInterval(t); t = null; }, { threshold: 0.6 });
+  });
+
   /* ---------- Recovery steps: progress line ---------- */
   var steps = document.querySelector(".steps");
   if (steps) once(steps, function (s) { s.classList.add("is-visible"); }, { threshold: 0.3 });
@@ -237,7 +268,7 @@
   reduce.addEventListener && reduce.addEventListener("change", function (mq) {
     if (mq.matches) {
       root.classList.remove("motion-ok");
-      document.querySelectorAll(".diagram__svg").forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+      document.querySelectorAll(".diagram__svg, .flowart__svg").forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
       document.querySelectorAll(".pkt-layer").forEach(function (l) { l.remove(); });
       document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("is-visible"); });
     }
