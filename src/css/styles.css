@@ -80,8 +80,26 @@ strong { font-weight: 600; }
 }
 .nav { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
 .wordmark {
-  font-weight: 700; font-size: 1.05rem; color: #fff; text-decoration: none; letter-spacing: -0.01em;
+  display: inline-flex; align-items: center; gap: 12px; color: #fff; text-decoration: none;
 }
+.wordmark__logo { display: block; width: 42px; height: 42px; flex: none; transition: transform .35s cubic-bezier(.2,.7,.2,1), filter .35s; }
+.wordmark__logo svg { width: 100%; height: 100%; }
+.wordmark__mono { font-family: var(--font-mono); font-size: 15px; font-weight: 500; fill: #fff; letter-spacing: -0.5px; }
+.wordmark__pulse { fill: var(--cyan); }
+.wordmark__text { display: flex; flex-direction: column; line-height: 1.1; }
+.wordmark__name {
+  font-weight: 700; font-size: 1.22rem; letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #ffffff 0%, #ffffff 45%, #8be2ef 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  background-size: 200% 100%; background-position: 0 0; transition: background-position .6s ease;
+}
+.wordmark__init { font-weight: 500; opacity: .75; }
+.wordmark__role { margin-top: 4px; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--slate-400); }
+.wordmark:hover .wordmark__logo { transform: rotate(-6deg) scale(1.06); filter: drop-shadow(0 0 10px rgba(92,211,230,.45)); }
+.wordmark:hover .wordmark__name { background-position: 100% 0; }
+@keyframes wmPulse { 0%, 100% { opacity: 1; r: 3; } 50% { opacity: .35; r: 4.2; } }
+.motion-ok .wordmark__pulse { animation: wmPulse 2.2s ease-in-out infinite; }
+@media (max-width: 359px) { .wordmark__role { display: none; } }
 .nav-menu { list-style: none; display: flex; gap: 6px; align-items: center; }
 .nav-menu a {
   display: inline-block; padding: 8px 14px; border-radius: 8px;
@@ -562,3 +580,4 @@ strong { font-weight: 600; }
 .d-node--env.is-done rect, .d-node--reg.is-done rect { fill: #e8f6f8; stroke: var(--cyan-ink); stroke-width: 2; }
 .d-chips .d-chip--eks { fill: #f4f1fb; stroke: var(--violet-ink); }
 @media (min-width: 700px) and (max-width: 959px) { .steps li:last-child:nth-child(odd) { grid-column: span 2; } }
+@media (forced-colors: active) { .wordmark__name { background: none; color: CanvasText; } }
