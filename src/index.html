@@ -259,7 +259,7 @@
           <figure class="case__cover flowart">
             <svg class="flowart__svg flowart__svg--wide" viewBox="0 0 1200 512" role="img" aria-labelledby="faw-t faw-d">
 <title id="faw-t">Animated illustration: from video frames to a user dashboard</title>
-<desc id="faw-d">Two zones joined by a site-to-site VPN. On the railway site, a trackside camera captures video frames and an edge device collects them; there is no GPU on site. The frames travel through the encrypted site-to-site VPN to AWS, where a GPU instance runs Docker with the NVIDIA runtime and CUDA. AI analytics marks a train in the frame, and the results reach a dashboard for the user.</desc>
+<desc id="faw-d">Two zones joined by a site-to-site VPN. On site, a camera captures video frames and an edge device collects them; there is no GPU on site. The frames travel through the encrypted site-to-site VPN to AWS, where a GPU instance runs Docker with the NVIDIA runtime and CUDA. AI analytics marks a detected object in the frame, and the results reach a dashboard for the user.</desc>
 <defs>
 <linearGradient id="faw-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1a30"/><stop offset="1" stop-color="#060b16"/></linearGradient>
 <radialGradient id="faw-spot" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="#5cd3e6" stop-opacity=".16"/><stop offset="1" stop-color="#5cd3e6" stop-opacity="0"/></radialGradient>
@@ -272,10 +272,10 @@
 <rect width="1200" height="512" fill="url(#faw-bg)"/>
 <rect width="1200" height="512" fill="url(#faw-grid)"/>
 <rect width="1200" height="358" fill="url(#faw-spot)"/>
-<rect x="12" y="62" width="440" height="376" rx="20" class="fa-zone"/><text x="30" y="87" class="fa-zone-t">ON-PREMISES · RAILWAY SITE</text>
+<rect x="12" y="62" width="440" height="376" rx="20" class="fa-zone"/><text x="30" y="87" class="fa-zone-t">ON-PREMISES · CLIENT SITE</text>
 <rect x="520" y="62" width="666" height="376" rx="20" class="fa-zone"/><text x="538" y="87" class="fa-zone-t">AWS CLOUD</text>
 <circle cx="32" cy="39" r="5" class="fa-live"/>
-<text x="46" y="44" class="fa-head">RAILWAY VIDEO ANALYTICS · DATA FLOW</text>
+<text x="46" y="44" class="fa-head">VIDEO ANALYTICS · DATA FLOW</text>
 <use href="#faw-frame" x="870" y="27" width="34" height="24"/>
 <text x="910" y="44" class="fa-legend">Video frame</text>
 <use href="#faw-result" x="1028" y="27" width="34" height="24"/>
@@ -296,9 +296,7 @@
 </g>
 <g class="fa-card" style="--accent:#5cd3e6"><rect x="19" y="99" width="200" height="330" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="0s" repeatCount="indefinite"/></rect><rect x="24" y="104" width="190" height="320" rx="16" fill="url(#faw-card)" class="fa-card-bg"/><path d="M40 105.5 H198" class="fa-card-top"/><text x="42" y="138" class="fa-num">01</text><rect x="117.80000000000001" y="122" width="78.19999999999999" height="24" rx="12" class="fa-pill"/><text x="156.9" y="138.5" class="fa-pill-t">CAPTURE</text><g transform="translate(119.0 232) scale(0.74)">
   <g class="fa-cam">
-    <line x1="-95" y1="84" x2="100" y2="84" class="fa-rail"/>
-    <line x1="-95" y1="96" x2="100" y2="96" class="fa-rail"/>
-    <g class="fa-sleepers"><line x1="-80" y1="80" x2="-80" y2="100"/><line x1="-50" y1="80" x2="-50" y2="100"/><line x1="-20" y1="80" x2="-20" y2="100"/><line x1="10" y1="80" x2="10" y2="100"/><line x1="40" y1="80" x2="40" y2="100"/><line x1="70" y1="80" x2="70" y2="100"/></g>
+    <line x1="-95" y1="92" x2="100" y2="92" class="fa-rail"/>
     <polygon points="-6,-30 98,62 30,78" class="fa-cone"/>
     <rect x="-72" y="-46" width="9" height="130" rx="3" class="fa-pole"/>
     <rect x="-66" y="-40" width="40" height="7" rx="3" class="fa-pole"/>
@@ -309,7 +307,7 @@
       <circle cx="33" cy="0" r="4" class="fa-lens-in"/>
     </g>
     <circle cx="-34" cy="-60" r="5" class="fa-rec"/>
-  </g></g><line x1="42" y1="318" x2="196" y2="318" class="fa-sep"/><text x="42" y="350" class="fa-name">Camera</text><text x="42" y="374" class="fa-sub">Trackside video feed</text><circle cx="48" cy="400" r="4" class="fa-tag-dot"/><text x="60" y="404.5" class="fa-tag">Video frames</text></g>
+  </g></g><line x1="42" y1="318" x2="196" y2="318" class="fa-sep"/><text x="42" y="350" class="fa-name">Camera</text><text x="42" y="374" class="fa-sub">On-site video feed</text><circle cx="48" cy="400" r="4" class="fa-tag-dot"/><text x="60" y="404.5" class="fa-tag">Video frames</text></g>
 <g class="fa-card" style="--accent:#34d399"><rect x="245" y="99" width="200" height="330" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="1s" repeatCount="indefinite"/></rect><rect x="250" y="104" width="190" height="320" rx="16" fill="url(#faw-card)" class="fa-card-bg"/><path d="M266 105.5 H424" class="fa-card-top"/><text x="268" y="138" class="fa-num">02</text><rect x="369.6" y="122" width="52.4" height="24" rx="12" class="fa-pill"/><text x="395.8" y="138.5" class="fa-pill-t">EDGE</text><g transform="translate(345.0 232) scale(0.74)">
   <g class="fa-dev">
     <rect x="-92" y="-66" width="184" height="132" rx="14" class="fa-box"/>
@@ -337,11 +335,11 @@
     <rect x="-88" y="-64" width="176" height="128" rx="10" class="fa-box"/>
     <rect x="-76" y="-52" width="152" height="104" rx="6" class="fa-screen"/>
     <path d="M-30 52 L-6 -30 M30 52 L6 -30" class="fa-track"/>
-    <path d="M-22 26 L22 26 M-16 4 L16 4 M-11 -14 L11 -14" class="fa-track fa-track--thin"/>
+    
     <g class="fa-det">
       <rect x="-24" y="-44" width="48" height="40" rx="3" class="fa-bbox"/>
       <rect x="-24" y="-56" width="40" height="12" rx="2" class="fa-bbox-tag"/>
-      <text x="-20" y="-47" class="fa-tag-t">train</text>
+      <text x="-20" y="-47" class="fa-tag-t">object</text>
     </g>
     <g class="fa-det fa-det--2">
       <rect x="34" y="4" width="32" height="40" rx="3" class="fa-bbox fa-bbox--amber"/>
@@ -389,7 +387,7 @@
 </svg>
             <svg class="flowart__svg flowart__svg--tall" viewBox="0 0 600 1404" role="img" aria-labelledby="fat-t fat-d">
 <title id="fat-t">Animated illustration: from video frames to a user dashboard</title>
-<desc id="fat-d">Two zones joined by a site-to-site VPN. On the railway site, a trackside camera captures video frames and an edge device collects them; there is no GPU on site. The frames travel through the encrypted site-to-site VPN to AWS, where a GPU instance runs Docker with the NVIDIA runtime and CUDA. AI analytics marks a train in the frame, and the results reach a dashboard for the user.</desc>
+<desc id="fat-d">Two zones joined by a site-to-site VPN. On site, a camera captures video frames and an edge device collects them; there is no GPU on site. The frames travel through the encrypted site-to-site VPN to AWS, where a GPU instance runs Docker with the NVIDIA runtime and CUDA. AI analytics marks a detected object in the frame, and the results reach a dashboard for the user.</desc>
 <defs>
 <linearGradient id="fat-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1a30"/><stop offset="1" stop-color="#060b16"/></linearGradient>
 <radialGradient id="fat-spot" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="#5cd3e6" stop-opacity=".16"/><stop offset="1" stop-color="#5cd3e6" stop-opacity="0"/></radialGradient>
@@ -402,10 +400,10 @@
 <rect width="600" height="1404" fill="url(#fat-bg)"/>
 <rect width="600" height="1404" fill="url(#fat-grid)"/>
 <rect width="600" height="491" fill="url(#fat-spot)"/>
-<rect x="10" y="78" width="580" height="478" rx="20" class="fa-zone"/><text x="28" y="103" class="fa-zone-t">ON-PREMISES · RAILWAY SITE</text>
+<rect x="10" y="78" width="580" height="478" rx="20" class="fa-zone"/><text x="28" y="103" class="fa-zone-t">ON-PREMISES · CLIENT SITE</text>
 <rect x="10" y="674" width="580" height="708" rx="20" class="fa-zone"/><text x="28" y="699" class="fa-zone-t">AWS CLOUD</text>
 <circle cx="32" cy="47" r="5" class="fa-live"/>
-<text x="46" y="52" class="fa-head">RAILWAY VIDEO ANALYTICS · DATA FLOW</text>
+<text x="46" y="52" class="fa-head">VIDEO ANALYTICS · DATA FLOW</text>
 <path id="fat-l0" d="M142 260 V400" class="fa-link"/>
 <path id="fat-l1" d="M142 490 V766" class="fa-link"/>
 <path id="fat-l2" d="M142 856 V996" class="fa-link"/>
@@ -422,9 +420,7 @@
 </g>
 <g class="fa-card" style="--accent:#5cd3e6"><rect x="19" y="115" width="562" height="200" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="0s" repeatCount="indefinite"/></rect><rect x="24" y="120" width="552" height="190" rx="16" fill="url(#fat-card)" class="fa-card-bg"/><path d="M40 121.5 H560" class="fa-card-top"/><g transform="translate(142 219.0) scale(0.86)">
   <g class="fa-cam">
-    <line x1="-95" y1="84" x2="100" y2="84" class="fa-rail"/>
-    <line x1="-95" y1="96" x2="100" y2="96" class="fa-rail"/>
-    <g class="fa-sleepers"><line x1="-80" y1="80" x2="-80" y2="100"/><line x1="-50" y1="80" x2="-50" y2="100"/><line x1="-20" y1="80" x2="-20" y2="100"/><line x1="10" y1="80" x2="10" y2="100"/><line x1="40" y1="80" x2="40" y2="100"/><line x1="70" y1="80" x2="70" y2="100"/></g>
+    <line x1="-95" y1="92" x2="100" y2="92" class="fa-rail"/>
     <polygon points="-6,-30 98,62 30,78" class="fa-cone"/>
     <rect x="-72" y="-46" width="9" height="130" rx="3" class="fa-pole"/>
     <rect x="-66" y="-40" width="40" height="7" rx="3" class="fa-pole"/>
@@ -435,7 +431,7 @@
       <circle cx="33" cy="0" r="4" class="fa-lens-in"/>
     </g>
     <circle cx="-34" cy="-60" r="5" class="fa-rec"/>
-  </g></g><line x1="250" y1="142" x2="250" y2="288" class="fa-sep"/><text x="270" y="166" class="fa-num">01</text><rect x="314" y="146" width="101" height="28" rx="14" class="fa-pill"/><text x="364.5" y="166" class="fa-pill-t">CAPTURE</text><text x="270" y="214" class="fa-name">Camera</text><text x="270" y="246" class="fa-sub">Trackside video feed</text><circle cx="276" cy="276" r="5" class="fa-tag-dot"/><text x="290" y="282" class="fa-tag">Video frames</text></g>
+  </g></g><line x1="250" y1="142" x2="250" y2="288" class="fa-sep"/><text x="270" y="166" class="fa-num">01</text><rect x="314" y="146" width="101" height="28" rx="14" class="fa-pill"/><text x="364.5" y="166" class="fa-pill-t">CAPTURE</text><text x="270" y="214" class="fa-name">Camera</text><text x="270" y="246" class="fa-sub">On-site video feed</text><circle cx="276" cy="276" r="5" class="fa-tag-dot"/><text x="290" y="282" class="fa-tag">Video frames</text></g>
 <g class="fa-card" style="--accent:#34d399"><rect x="19" y="345" width="562" height="200" rx="21" class="fa-glow" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.17;0.2;1" dur="5s" begin="1s" repeatCount="indefinite"/></rect><rect x="24" y="350" width="552" height="190" rx="16" fill="url(#fat-card)" class="fa-card-bg"/><path d="M40 351.5 H560" class="fa-card-top"/><g transform="translate(142 449.0) scale(0.86)">
   <g class="fa-dev">
     <rect x="-92" y="-66" width="184" height="132" rx="14" class="fa-box"/>
@@ -463,11 +459,11 @@
     <rect x="-88" y="-64" width="176" height="128" rx="10" class="fa-box"/>
     <rect x="-76" y="-52" width="152" height="104" rx="6" class="fa-screen"/>
     <path d="M-30 52 L-6 -30 M30 52 L6 -30" class="fa-track"/>
-    <path d="M-22 26 L22 26 M-16 4 L16 4 M-11 -14 L11 -14" class="fa-track fa-track--thin"/>
+    
     <g class="fa-det">
       <rect x="-24" y="-44" width="48" height="40" rx="3" class="fa-bbox"/>
       <rect x="-24" y="-56" width="40" height="12" rx="2" class="fa-bbox-tag"/>
-      <text x="-20" y="-47" class="fa-tag-t">train</text>
+      <text x="-20" y="-47" class="fa-tag-t">object</text>
     </g>
     <g class="fa-det fa-det--2">
       <rect x="34" y="4" width="32" height="40" rx="3" class="fa-bbox fa-bbox--amber"/>
@@ -511,12 +507,12 @@
 
           <div class="case__body">
             <p class="case__kicker"><span class="case__num">02</span> AI infrastructure</p>
-            <h3 id="case-gpu-title">Deploying GPU infrastructure for railway video analytics</h3>
-            <p class="case__project">Project: railway video-analytics system (client name withheld)</p>
+            <h3 id="case-gpu-title">Deploying GPU infrastructure for video analytics</h3>
+            <p class="case__project">Project: video-analytics system (client name withheld)</p>
 
             <div class="case__cols">
               <dl class="case__facts">
-                <div><dt>The problem</dt><dd>A video-analytics application had to analyse railway camera footage without exposing the site’s camera network. The site has no GPU, so frames are sent from an on-site edge device through a site-to-site VPN to a GPU instance on AWS. The AI model needs that GPU to process frames fast enough, and getting containerized software to use that GPU reliably — and to notice when it stalls — takes careful setup.</dd></div>
+                <div><dt>The problem</dt><dd>A video-analytics application had to analyse camera footage without exposing the site’s camera network. The site has no GPU, so frames are sent from an on-site edge device through a site-to-site VPN to a GPU instance on AWS. The AI model needs that GPU to process frames fast enough, and getting containerized software to use that GPU reliably — and to notice when it stalls — takes careful setup.</dd></div>
                 <div><dt>The result</dt><dd>A working deployment where frames reach AWS only through the encrypted site-to-site VPN and GPU inference runs in Docker, with monitoring in place; a separate Kubernetes test environment for trying changes before they go live; and a documented path toward production Kubernetes.</dd></div>
               </dl>
               <div class="case__facts">
@@ -536,8 +532,8 @@
               <p class="badge badge--diagram">Architecture diagram · simplified</p>
               <!-- Wide version -->
               <svg class="diagram__svg diagram__svg--wide" viewBox="0 0 960 440" role="img" aria-labelledby="arch-w-title arch-w-desc">
-                <title id="arch-w-title">Railway video analytics: site to AWS over a site-to-site VPN</title>
-                <desc id="arch-w-desc">On the railway site, a trackside camera sends video frames to an edge device; there is no GPU on site. The edge device sends the frames through an encrypted site-to-site VPN to AWS. In AWS, a containerized video application on a GPU instance running Docker passes frames to GPU inference using the NVIDIA runtime and CUDA, which produces analytics output for the user dashboard. Prometheus collects application and GPU metrics and Grafana queries Prometheus for dashboards.</desc>
+                <title id="arch-w-title">Video analytics: site to AWS over a site-to-site VPN</title>
+                <desc id="arch-w-desc">On site, a camera sends video frames to an edge device; there is no GPU on site. The edge device sends the frames through an encrypted site-to-site VPN to AWS. In AWS, a containerized video application on a GPU instance running Docker passes frames to GPU inference using the NVIDIA runtime and CUDA, which produces analytics output for the user dashboard. Prometheus collects application and GPU metrics and Grafana queries Prometheus for dashboards.</desc>
                 <defs>
                   <marker id="aw-main" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-main" /></marker>
                   <marker id="aw-mon" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-mon" /></marker>
@@ -547,7 +543,7 @@
                 <text class="d-tag" x="24" y="82">ON-SITE · NO GPU</text>
                 <rect class="d-bound d-bound--aws" x="238" y="56" width="712" height="330" rx="14" />
                 <text class="d-tag" x="256" y="82">AWS · GPU INSTANCE · DOCKER</text>
-                <g class="d-node"><rect x="24" y="112" width="156" height="70" rx="10" /><text class="d-title" x="102" y="142" text-anchor="middle">Camera feed</text><text class="d-sub" x="102" y="164" text-anchor="middle">trackside camera</text></g>
+                <g class="d-node"><rect x="24" y="112" width="156" height="70" rx="10" /><text class="d-title" x="102" y="142" text-anchor="middle">Camera feed</text><text class="d-sub" x="102" y="164" text-anchor="middle">on-site camera</text></g>
                 <g class="d-node"><rect x="24" y="290" width="156" height="70" rx="10" /><text class="d-title" x="102" y="320" text-anchor="middle">Edge device</text><text class="d-sub" x="102" y="342" text-anchor="middle">collects frames</text></g>
                 <path class="d-arrow" d="M102 182 V286" marker-end="url(#aw-main)" /><text class="d-elabel" x="110" y="240">frames</text>
                 <path class="d-arrow d-arrow--vpn" d="M180 325 H214 V147 H254" marker-end="url(#aw-vpn)" />
@@ -575,8 +571,8 @@
               </svg>
               <!-- Tall version (narrow screens) -->
               <svg class="diagram__svg diagram__svg--tall" viewBox="0 0 360 800" role="img" aria-labelledby="arch-t-title arch-t-desc">
-                <title id="arch-t-title">Railway video analytics: site to AWS over a site-to-site VPN</title>
-                <desc id="arch-t-desc">Top to bottom: on the railway site, the camera feed goes to an edge device; there is no GPU on site. Frames travel through an encrypted site-to-site VPN to AWS, where a video application container on a GPU instance running Docker passes frames to GPU inference with the NVIDIA runtime and CUDA, which produces analytics output. A monitoring branch sends metrics to Prometheus, which Grafana queries for dashboards.</desc>
+                <title id="arch-t-title">Video analytics: site to AWS over a site-to-site VPN</title>
+                <desc id="arch-t-desc">Top to bottom: on site, the camera feed goes to an edge device; there is no GPU on site. Frames travel through an encrypted site-to-site VPN to AWS, where a video application container on a GPU instance running Docker passes frames to GPU inference with the NVIDIA runtime and CUDA, which produces analytics output. A monitoring branch sends metrics to Prometheus, which Grafana queries for dashboards.</desc>
                 <defs>
                   <marker id="at-main" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-main" /></marker>
                   <marker id="at-mon" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk-mon" /></marker>
@@ -584,7 +580,7 @@
                   </defs>
                 <rect class="d-bound" x="32" y="6" width="268" height="196" rx="14" />
                 <text class="d-tag" x="46" y="28">ON-SITE · NO GPU</text>
-                <g class="d-node"><rect x="58" y="40" width="208" height="54" rx="10" /><text class="d-title" x="162" y="63" text-anchor="middle">Camera feed</text><text class="d-sub" x="162" y="82" text-anchor="middle">trackside camera</text></g>
+                <g class="d-node"><rect x="58" y="40" width="208" height="54" rx="10" /><text class="d-title" x="162" y="63" text-anchor="middle">Camera feed</text><text class="d-sub" x="162" y="82" text-anchor="middle">on-site camera</text></g>
                 <path class="d-arrow" d="M162 94 V128" marker-end="url(#at-main)" /><text class="d-elabel" x="172" y="116">frames</text>
                 <g class="d-node"><rect x="58" y="132" width="208" height="54" rx="10" /><text class="d-title" x="162" y="155" text-anchor="middle">Edge device</text><text class="d-sub" x="162" y="174" text-anchor="middle">collects frames</text></g>
                 <path class="d-arrow d-arrow--vpn" d="M162 186 V274" marker-end="url(#at-vpn)" /><text class="d-elabel d-elabel--vpn" x="174" y="236">site-to-site VPN</text>
@@ -630,7 +626,7 @@
             <p class="case__kicker"><span class="case__num">03</span> Release engineering</p>
             <h3 id="case-cicd-title">Automating application releases with Jenkins</h3>
             <dl class="case__facts case__facts--row">
-              <div><dt>The problem</dt><dd>When releases depend on manual steps, they vary from person to person, and code-quality and test results sit outside the release — so problems are easy to miss until later. Two railway application projects needed a consistent release path from code to the Dev, UAT and Production environments.</dd></div>
+              <div><dt>The problem</dt><dd>When releases depend on manual steps, they vary from person to person, and code-quality and test results sit outside the release — so problems are easy to miss until later. Two application projects needed a consistent release path from code to the Dev, UAT and Production environments.</dd></div>
               <div><dt>What I did</dt><dd>I implemented Jenkins pipelines for both projects with linting, automated tests, SonarQube code-quality analysis and Docker image builds. Each build pushes a tagged image to Amazon ECR (AWS’s container registry), and the pipeline deploys it to Amazon ECS (AWS’s container service) for Dev and UAT, then to Amazon EKS (AWS’s managed Kubernetes) for Production.</dd></div>
               <div><dt>The result</dt><dd>Changes run through the same checks each time, and developers can review code-quality and test results within the release process instead of hunting for them separately. Dev, UAT and Production all pull from the same registry, so the image that was tested is the image that gets released.</dd></div>
             </dl>
